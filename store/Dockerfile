@@ -15,7 +15,11 @@ RUN apt-get update \
   && rm -rf /var/lib/apt/lists/*
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
-ENV NEXT_TELEMETRY_DISABLED=1
+# Nilai build-time: `next build` mengevaluasi konfigurasi route, bukan
+# koneksi database. Nilai asli tetap datang dari env_file saat runtime.
+ENV DATABASE_URL="postgresql://build:build@127.0.0.1:5432/build" \
+    BETTER_AUTH_SECRET="build-time-placeholder-minimal-32-karakter" \
+    NEXT_TELEMETRY_DISABLED=1
 RUN npx prisma generate && npm run build
 
 FROM node:22-bookworm-slim AS runner
