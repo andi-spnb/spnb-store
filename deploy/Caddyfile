@@ -1,0 +1,11 @@
+# HTTPS otomatis (Let's Encrypt) untuk domain toko saja.
+# Situs bio (spnbdigital.id) dan SNK (snk.spnbdigital.id) ada di cPanel,
+# jadi DNS kedua domain itu tidak boleh mengarah ke VPS ini.
+{
+	email admin@spnbdigital.id
+}
+
+{$STORE_DOMAIN} {
+	encode zstd gzip
+	reverse_proxy store:3010
+}

@@ -1,0 +1,935 @@
+// Skema database SPNB DIGITAL Store
+// Mengikuti docs/03-arsitektur-erd-database.md (D-55 s.d. D-65).
+// Konvensi: PK UUID (string), uang integer rupiah, waktu timestamptz UTC,
+// enum sebagai enum database, tanpa hard delete pada data transaksi.
+// Indeks parsial (keranjang aktif tunggal, satu percobaan terbuka per item,
+// unik lower(email)) dibuat lewat migrasi SQL khusus karena di luar kemampuan DSL Prisma.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ---------- Enum ----------
+
+enum Role {
+  CUSTOMER
+  STAFF
+  OWNER
+}
+
+enum UserStatus {
+  ACTIVE
+  SUSPENDED
+}
+
+enum SupplierProductStatus {
+  ACTIVE
+  MISSING
+}
+
+enum SupplierVariationStatus {
+  ACTIVE
+  ORPHANED
+}
+
+enum MarkupMode {
+  PERCENT
+  FIXED
+}
+
+enum ProductStatus {
+  DRAFT
+  PUBLISHED
+  HIDDEN
+  BLOCKED
+}
+
+enum PriceCheck {
+  OK
+  BELOW_MARGIN
+}
+
+enum VariantStatus {
+  DRAFT
+  PUBLISHED
+  HIDDEN
+  BLOCKED
+  ORPHANED
+}
+
+enum CartStatus {
+  ACTIVE
+  CHECKED_OUT
+}
+
+enum OrderStatus {
+  PENDING_PAYMENT
+  PAID
+  PROCESSING
+  COMPLETED
+  PARTIALLY_COMPLETED
+  PAYMENT_EXPIRED
+  PAYMENT_FAILED
+  CANCELLED
+  REFUND_PENDING
+  REFUNDED
+}
+
+enum ItemStatus {
+  AWAITING_PAYMENT
+  QUEUED
+  SENDING
+  RETRY_WAIT
+  WAITING_SUPPLIER_BALANCE
+  OUT_OF_STOCK
+  RECONCILING
+  NEEDS_REVIEW
+  MANUAL_PENDING
+  DELIVERED
+  REFUND_PENDING
+  REFUNDED
+}
+
+enum OrderOrigin {
+  PURCHASE
+  REPLACEMENT
+}
+
+enum PaymentProvider {
+  DOKU_QRIS
+}
+
+enum PaymentStatus {
+  CREATED
+  PENDING
+  PAID
+  EXPIRED
+  CANCELLED
+  FAILED
+  MISMATCH
+}
+
+enum PaymentEventSource {
+  NOTIFY
+  QUERY
+  ADMIN
+}
+
+enum AttemptStatus {
+  SENDING
+  SUCCEEDED
+  NOT_PROCESSED
+  AMBIGUOUS
+  ABANDONED
+}
+
+enum BalanceSource {
+  POLL
+  POST_ORDER
+  MANUAL
+}
+
+enum TopupStatus {
+  CREATED
+  PAID
+  EXPIRED
+}
+
+enum SyncStatus {
+  RUNNING
+  SUCCESS
+  FAILED
+}
+
+enum ClaimStatus {
+  OPEN
+  APPROVED_REPLACEMENT
+  APPROVED_REFUND
+  REJECTED
+  CLOSED
+}
+
+enum RefundMethod {
+  MANUAL
+  DOKU_API
+}
+
+enum RefundStatus {
+  REFUND_PENDING
+  REFUNDED
+  REFUND_REJECTED
+}
+
+enum NotificationChannel {
+  WHATSAPP
+  EMAIL
+}
+
+enum NotificationStatus {
+  QUEUED
+  SENT
+  FAILED
+  SKIPPED
+}
+
+enum AlertSeverity {
+  INFO
+  WARN
+  CRITICAL
+}
+
+enum ActorType {
+  SYSTEM
+  CUSTOMER
+  ADMIN
+}
+
+// ---------- Identitas dan akses (skema kanonis Better Auth + kolom tambahan) ----------
+
+model User {
+  id               String     @id @default(uuid())
+  name             String
+  email            String     @unique
+  emailVerified    Boolean    @default(false) @map("email_verified")
+  image            String?
+  phoneE164        String?    @map("phone_e164")
+  waOptIn          Boolean    @default(false) @map("wa_opt_in")
+  role             Role       @default(CUSTOMER)
+  status           UserStatus @default(ACTIVE)
+  twoFactorEnabled Boolean    @default(false) @map("two_factor_enabled")
+  createdAt        DateTime   @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt        DateTime   @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  accounts       Account[]
+  sessions       Session[]
+  twoFactor      TwoFactor?
+  carts          Cart[]
+  orders         Order[]
+  notifications  Notification[]
+  auditLogs      AuditLog[]
+  warrantyClaims WarrantyClaim[]
+  settingsEdited AppSetting[]      @relation("AppSettingUpdatedBy")
+  articles       Article[]         @relation("ArticleAuthor")
+  topupsCreated  SupplierTopup[] @relation("TopupCreatedBy")
+  alertsAcked    Alert[]         @relation("AlertAcknowledgedBy")
+  verificationCodes VerificationCode[]
+
+  @@index([phoneE164])
+  @@map("users")
+}
+
+model Account {
+  id                      String    @id @default(uuid())
+  userId                  String    @map("user_id")
+  providerId              String    @map("provider_id")
+  accountId               String    @map("account_id")
+  password                String?
+  accessToken             String?   @map("access_token")
+  refreshToken            String?   @map("refresh_token")
+  idToken                 String?   @map("id_token")
+  accessTokenExpiresAt    DateTime? @map("access_token_expires_at") @db.Timestamptz(3)
+  refreshTokenExpiresAt   DateTime? @map("refresh_token_expires_at") @db.Timestamptz(3)
+  scope                   String?
+  createdAt               DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt               DateTime  @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([providerId, accountId])
+  @@index([userId])
+  @@map("accounts")
+}
+
+model Session {
+  id        String   @id @default(uuid())
+  userId    String   @map("user_id")
+  token     String   @unique
+  expiresAt DateTime @map("expires_at") @db.Timestamptz(3)
+  ipAddress String?  @map("ip_address")
+  userAgent String?  @map("user_agent")
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("sessions")
+}
+
+model Verification {
+  id         String    @id @default(uuid())
+  identifier String
+  value      String
+  expiresAt  DateTime  @map("expires_at") @db.Timestamptz(3)
+  createdAt  DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt  DateTime  @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  @@index([identifier])
+  @@map("verifications")
+}
+
+model TwoFactor {
+  id                       String    @id @default(uuid())
+  userId                   String    @unique @map("user_id")
+  secret                   String
+  backupCodes              String    @map("backup_codes")
+  verified                 Boolean   @default(false)
+  failedVerificationCount  Int       @default(0) @map("failed_verification_count")
+  lockedUntil              DateTime? @map("locked_until") @db.Timestamptz(3)
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([secret])
+  @@map("two_factor")
+}
+
+model RateLimit {
+  id          String   @id @default(uuid())
+  key         String   @unique
+  count       Int
+  lastRequest DateTime @map("last_request") @db.Timestamptz(3)
+
+  @@map("rate_limit")
+}
+
+model LoginAttempt {
+  id            String    @id @default(uuid())
+  emailHash     String    @unique @map("email_hash")
+  failedCount   Int       @default(0) @map("failed_count")
+  firstFailedAt DateTime? @map("first_failed_at") @db.Timestamptz(3)
+  lockedUntil   DateTime? @map("locked_until") @db.Timestamptz(3)
+
+  @@map("login_attempts")
+}
+
+// ---------- Katalog dan harga ----------
+
+model SupplierProduct {
+  id            String                @id @default(uuid())
+  externalId    String                @unique @map("external_id")
+  nameRaw       String                @map("name_raw")
+  descriptionRaw String              @map("description_raw")
+  stockCache    Int                   @map("stock_cache")
+  soldRaw       Int                   @default(0) @map("sold_raw")
+  lastSeenAt    DateTime              @map("last_seen_at") @db.Timestamptz(3)
+  syncStatus    SupplierProductStatus @default(ACTIVE) @map("sync_status")
+
+  variations SupplierVariation[]
+
+  @@map("supplier_products")
+}
+
+model SupplierVariation {
+  id               String                 @id @default(uuid())
+  supplierProductId String               @map("supplier_product_id")
+  nameRaw          String                 @map("name_raw")
+  cost             Int
+  stockCache       Int                    @map("stock_cache")
+  lastSeenAt       DateTime               @map("last_seen_at") @db.Timestamptz(3)
+  syncStatus       SupplierVariationStatus @default(ACTIVE) @map("sync_status")
+
+  supplierProduct SupplierProduct     @relation(fields: [supplierProductId], references: [id])
+  costHistory     SupplierCostHistory[]
+  productVariant  ProductVariant?
+
+  @@unique([supplierProductId, nameRaw])
+  @@map("supplier_variations")
+}
+
+model Category {
+  id                 String     @id @default(uuid())
+  name               String
+  slug               String     @unique
+  sort               Int        @default(0)
+  defaultMarkupMode  MarkupMode @default(PERCENT) @map("default_markup_mode")
+  defaultMarkupValue Int        @default(15) @map("default_markup_value")
+
+  products Product[]
+
+  @@map("categories")
+}
+
+model Product {
+  id            String        @id @default(uuid())
+  categoryId    String        @map("category_id")
+  title         String
+  slug          String        @unique
+  summary       String
+  description   String
+  usageGuide    String        @map("usage_guide")
+  warrantyText  String        @map("warranty_text")
+  warrantyDays  Int?          @map("warranty_days")
+  deliveryType  String        @map("delivery_type")
+  status        ProductStatus @default(DRAFT)
+  blockedReason String?       @map("blocked_reason")
+  sort          Int           @default(0)
+  createdAt     DateTime      @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt     DateTime      @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  category Category         @relation(fields: [categoryId], references: [id])
+  variants ProductVariant[]
+  media    ProductMedia[]
+
+  @@index([status])
+  @@map("products")
+}
+
+model ProductVariant {
+  id                  String        @id @default(uuid())
+  productId           String        @map("product_id")
+  supplierVariationId String?       @unique @map("supplier_variation_id")
+  displayName         String        @map("display_name")
+  durationLabel       String        @map("duration_label")
+  markupOverrideMode  MarkupMode?   @map("markup_override_mode")
+  markupOverrideValue Int?          @map("markup_override_value")
+  sellPrice           Int           @map("sell_price")
+  priceCheck          PriceCheck    @default(OK) @map("price_check")
+  status              VariantStatus @default(DRAFT)
+  maxQtyPerOrder      Int           @default(5) @map("max_qty_per_order")
+  manualStock         Int?          @map("manual_stock")
+  manualCost          Int?          @map("manual_cost")
+  createdAt           DateTime      @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt           DateTime      @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  product          Product          @relation(fields: [productId], references: [id])
+  supplierVariation SupplierVariation? @relation(fields: [supplierVariationId], references: [id])
+  cartItems        CartItem[]
+  orderItems       OrderItem[]
+  holds            StockHold[]
+  stockCredentials StockCredential[]
+
+  @@index([productId, status])
+  @@map("product_variants")
+}
+
+model ProductMedia {
+  id        String @id @default(uuid())
+  productId String @map("product_id")
+  filePath  String @map("file_path")
+  mime      String
+  size      Int
+  alt       String?
+  sort      Int    @default(0)
+
+  product Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([productId])
+  @@map("product_media")
+}
+
+model SupplierCostHistory {
+  id                 String   @id @default(uuid())
+  supplierVariationId String  @map("supplier_variation_id")
+  cost               Int
+  observedAt         DateTime @default(now()) @map("observed_at") @db.Timestamptz(3)
+
+  supplierVariation SupplierVariation? @relation(fields: [supplierVariationId], references: [id])
+
+  @@index([supplierVariationId, observedAt])
+  @@map("supplier_cost_history")
+}
+
+// ---------- Artikel / berita ----------
+
+enum ArticleStatus {
+  DRAFT
+  PUBLISHED
+  ARCHIVED
+}
+
+model Article {
+  id          String        @id @default(uuid())
+  slug        String        @unique
+  title       String
+  excerpt     String
+  content     String
+  coverUrl    String?       @map("cover_url")
+  tag         String        @default("")
+  status      ArticleStatus @default(DRAFT)
+  publishedAt DateTime?     @map("published_at") @db.Timestamptz(3)
+  authorId    String?       @map("author_id")
+  createdAt   DateTime      @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt   DateTime      @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  author User? @relation("ArticleAuthor", fields: [authorId], references: [id])
+
+  @@index([status, publishedAt])
+  @@index([tag])
+  @@map("articles")
+}
+
+// ---------- Tahanan stok (anti-oversell checkout bersamaan) ----------
+
+enum HoldStatus {
+  ACTIVE
+  CONSUMED
+  RELEASED
+}
+
+model StockHold {
+  id        String     @id @default(uuid())
+  variantId String     @map("variant_id")
+  orderId   String     @map("order_id")
+  qty       Int
+  status    HoldStatus @default(ACTIVE)
+  expiresAt DateTime   @map("expires_at") @db.Timestamptz(3)
+  createdAt DateTime   @default(now()) @map("created_at") @db.Timestamptz(3)
+  closedAt  DateTime?  @map("closed_at") @db.Timestamptz(3)
+
+  variant ProductVariant @relation(fields: [variantId], references: [id], onDelete: Cascade)
+  order   Order          @relation(fields: [orderId], references: [id], onDelete: Cascade)
+
+  @@index([variantId, status])
+  @@index([orderId, status])
+  @@index([status, expiresAt])
+  @@map("stock_holds")
+}
+
+// ---------- Banner beranda ----------
+
+enum BannerStatus {
+  ACTIVE
+  INACTIVE
+}
+
+model Banner {
+  id        String       @id @default(uuid())
+  title     String
+  subtitle  String       @default("")
+  badge     String       @default("")
+  imageUrl  String?      @map("image_url")
+  ctaLabel  String?      @map("cta_label")
+  ctaHref   String?      @map("cta_href")
+  sort      Int          @default(0)
+  status    BannerStatus @default(ACTIVE)
+  startsAt  DateTime?    @map("starts_at") @db.Timestamptz(3)
+  endsAt    DateTime?    @map("ends_at") @db.Timestamptz(3)
+  createdAt DateTime     @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime     @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  @@index([status, sort])
+  @@map("banners")
+}
+
+model AppSetting {
+  key       String   @id
+  value     Json
+  updatedById String? @map("updated_by")
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  updatedBy User? @relation("AppSettingUpdatedBy", fields: [updatedById], references: [id])
+
+  @@map("app_settings")
+}
+
+// FAQ toko, dikelola dari /admin/konten; dipakai halaman /faq dan schema FAQPage.
+enum FaqStatus {
+  ACTIVE
+  HIDDEN
+}
+
+model Faq {
+  id        String    @id @default(uuid())
+  question  String
+  answer    String
+  sort      Int       @default(0)
+  status    FaqStatus @default(ACTIVE)
+  createdAt DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime  @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  @@index([status, sort])
+  @@map("faqs")
+}
+
+// ---------- Keranjang, pesanan, pembayaran ----------
+
+model Cart {
+  id        String     @id @default(uuid())
+  userId    String     @map("user_id")
+  status    CartStatus @default(ACTIVE)
+  createdAt DateTime   @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime   @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  user  User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  items CartItem[]
+
+  @@map("carts")
+}
+
+model CartItem {
+  id                String @id @default(uuid())
+  cartId            String @map("cart_id")
+  variantId         String @map("variant_id")
+  quantity          Int
+  unitPriceSnapshot Int    @map("unit_price_snapshot")
+
+  cart    Cart           @relation(fields: [cartId], references: [id], onDelete: Cascade)
+  variant ProductVariant @relation(fields: [variantId], references: [id])
+
+  @@unique([cartId, variantId])
+  @@map("cart_items")
+}
+
+model Order {
+  id                String      @id @default(uuid())
+  orderNo           String      @unique @map("order_no")
+  userId            String      @map("user_id")
+  status            OrderStatus @default(PENDING_PAYMENT)
+  subtotal          Int
+  total             Int
+  feeRateBps        Int         @default(9930) @map("fee_rate_bps")
+  feeEstimate       Int         @map("fee_estimate")
+  paymentExpiresAt  DateTime?   @map("payment_expires_at") @db.Timestamptz(3)
+  paidAt            DateTime?   @map("paid_at") @db.Timestamptz(3)
+  completedAt       DateTime?   @map("completed_at") @db.Timestamptz(3)
+  customerNote      String?     @map("customer_note")
+  createdAt         DateTime    @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt         DateTime    @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  user     User          @relation(fields: [userId], references: [id])
+  items    OrderItem[]
+  holds    StockHold[]
+  payments Payment[]
+  refunds  Refund[]
+  events   OrderEvent[]
+
+  @@index([userId, createdAt])
+  @@index([status])
+  @@map("orders")
+}
+
+model OrderItem {
+  id                            String      @id @default(uuid())
+  orderId                       String      @map("order_id")
+  variantId                     String      @map("variant_id")
+  origin                        OrderOrigin  @default(PURCHASE)
+  replacesItemId                String?     @map("replaces_item_id")
+  titleSnapshot                 String      @map("title_snapshot")
+  variantSnapshot               String      @map("variant_snapshot")
+  supplierProductIdSnapshot     String      @map("supplier_product_id_snapshot")
+  supplierVariationNameSnapshot String      @map("supplier_variation_name_snapshot")
+  quantity                      Int
+  unitPrice                     Int         @map("unit_price")
+  costSnapshot                  Int         @map("cost_snapshot")
+  lineTotal                     Int         @map("line_total")
+  status                        ItemStatus  @default(AWAITING_PAYMENT)
+  deliveredAt                   DateTime?   @map("delivered_at") @db.Timestamptz(3)
+  warrantyExpiresAt             DateTime?   @map("warranty_expires_at") @db.Timestamptz(3)
+  createdAt                     DateTime    @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt                     DateTime    @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  order              Order          @relation(fields: [orderId], references: [id])
+  variant            ProductVariant @relation(fields: [variantId], references: [id])
+  replaces           OrderItem?     @relation("Replacement", fields: [replacesItemId], references: [id])
+  replacedBy         OrderItem[]    @relation("Replacement")
+  supplyAttempts     SupplyAttempt[]
+  deliveredCredentials DeliveredCredential[]
+  warrantyClaims     WarrantyClaim[]
+  refunds            Refund[]
+  orderEvents        OrderEvent[]
+
+  @@index([orderId, variantId])
+  @@index([status])
+  @@map("order_items")
+}
+
+model Payment {
+  id                String         @id @default(uuid())
+  orderId           String         @map("order_id")
+  provider          PaymentProvider @default(DOKU_QRIS)
+  partnerReferenceNo String        @unique @map("partner_reference_no")
+  dokuReferenceNo   String?        @unique @map("doku_reference_no")
+  amount            Int
+  status            PaymentStatus  @default(CREATED)
+  qrContent         String?        @map("qr_content")
+  expiresAt         DateTime?      @map("expires_at") @db.Timestamptz(3)
+  paidAt            DateTime?      @map("paid_at") @db.Timestamptz(3)
+  feeAmount         Int?           @map("fee_amount")
+  issuerName        String?        @map("issuer_name")
+  approvalCodeEnc   String?        @map("approval_code_enc")
+  lastQueryAt       DateTime?      @map("last_query_at") @db.Timestamptz(3)
+  lastQueryRaw      Json?          @map("last_query_raw")
+  createdAt         DateTime       @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt         DateTime       @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  order   Order          @relation(fields: [orderId], references: [id])
+  events  PaymentEvent[]
+  refunds Refund[]
+
+  @@index([orderId])
+  @@index([status])
+  @@map("payments")
+}
+
+model PaymentEvent {
+  id          String             @id @default(uuid())
+  paymentId   String             @map("payment_id")
+  source      PaymentEventSource
+  eventKey    String             @map("event_key")
+  payload     Json
+  processedAt DateTime           @default(now()) @map("processed_at") @db.Timestamptz(3)
+
+  payment Payment @relation(fields: [paymentId], references: [id])
+
+  @@unique([source, eventKey])
+  @@map("payment_events")
+}
+
+model OrderEvent {
+  id          String     @id @default(uuid())
+  orderId     String     @map("order_id")
+  orderItemId String?    @map("order_item_id")
+  type        String
+  fromStatus  String?    @map("from_status")
+  toStatus    String?    @map("to_status")
+  actorType   ActorType  @default(SYSTEM) @map("actor_type")
+  actorId     String?    @map("actor_id")
+  note        String?
+  createdAt   DateTime   @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  order       Order      @relation(fields: [orderId], references: [id])
+  orderItem   OrderItem? @relation(fields: [orderItemId], references: [id])
+
+  @@index([orderId, createdAt])
+  @@map("order_events")
+}
+
+// ---------- Pemenuhan dan kredensial ----------
+
+model SupplyAttempt {
+  id                    String        @id @default(uuid())
+  orderItemId           String        @map("order_item_id")
+  status                AttemptStatus @default(SENDING)
+  balanceBefore         Int?          @map("balance_before")
+  sentAt                DateTime      @default(now()) @map("sent_at") @db.Timestamptz(3)
+  quantity              Int
+  variationNameSent     String        @map("variation_name_sent")
+  httpStatus            Int?          @map("http_status")
+  supplierError         String?       @map("supplier_error")
+  supplierTransactionId String?       @map("supplier_transaction_id")
+  responseRawEnc        String?       @map("response_raw_enc")
+  resolvedBy            String?       @map("resolved_by")
+  resolvedAt            DateTime?     @map("resolved_at") @db.Timestamptz(3)
+
+  orderItem  OrderItem             @relation(fields: [orderItemId], references: [id])
+  credential DeliveredCredential?
+
+  @@index([supplierTransactionId])
+  @@map("supply_attempts")
+}
+
+model DeliveredCredential {
+  id              String   @id @default(uuid())
+  orderItemId     String   @map("order_item_id")
+  supplyAttemptId String?  @unique @map("supply_attempt_id")
+  position        Int
+  ciphertext      String
+  nonce           String
+  keyId           String   @map("key_id")
+  revealedCount   Int      @default(0) @map("revealed_count")
+  lastRevealedAt  DateTime? @map("last_revealed_at") @db.Timestamptz(3)
+
+  orderItem     OrderItem      @relation(fields: [orderItemId], references: [id])
+  supplyAttempt SupplyAttempt? @relation(fields: [supplyAttemptId], references: [id])
+  stockCredential StockCredential?
+
+  @@unique([orderItemId, position])
+  @@map("delivered_credentials")
+}
+
+// Kode verifikasi email (D-90): dikirim lewat email atau WhatsApp, disimpan
+// sebagai hash, berlaku 10 menit, maksimal 5 percobaan.
+model VerificationCode {
+  id         String    @id @default(uuid())
+  userId     String    @map("user_id")
+  channel    String // EMAIL | WHATSAPP
+  codeHash   String    @map("code_hash")
+  attempts   Int       @default(0)
+  expiresAt  DateTime  @map("expires_at") @db.Timestamptz(3)
+  consumedAt DateTime? @map("consumed_at") @db.Timestamptz(3)
+  createdAt  DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, channel])
+  @@map("verification_codes")
+}
+
+// Log email transaksional: admin bisa mengecek status pengiriman dan
+// alasan kegagalannya langsung dari panel (8 Des 2026).
+model EmailLog {
+  id         String   @id @default(uuid())
+  recipient  String
+  subject    String
+  template   String
+  status     String // SENT | FAILED | SKIPPED
+  providerId String?  @map("provider_id")
+  error      String?
+  createdAt  DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  @@index([createdAt])
+  @@map("email_log")
+}
+
+// Akun yang diunggah admin untuk pengiriman otomatis produk manual (D-88):
+// sekali unggah, sistem mengirimkannya sendiri saat pesanan dibayar.
+model StockCredential {
+  id        String   @id @default(uuid())
+  variantId String   @map("variant_id")
+  position  Int
+  ciphertext String
+  nonce     String
+  keyId     String   @map("key_id")
+  status    String   @default("AVAILABLE") // AVAILABLE | RESERVED | DELIVERED
+  deliveredCredentialId String? @unique @map("delivered_credential_id")
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  deliveredAt DateTime? @map("delivered_at") @db.Timestamptz(3)
+
+  variant             ProductVariant       @relation(fields: [variantId], references: [id])
+  deliveredCredential DeliveredCredential? @relation(fields: [deliveredCredentialId], references: [id])
+
+  @@index([variantId, status])
+  @@map("stock_credentials")
+}
+
+model SupplierBalanceSnapshot {
+  id         String        @id @default(uuid())
+  balance    Int
+  source     BalanceSource
+  observedAt DateTime      @default(now()) @map("observed_at") @db.Timestamptz(3)
+
+  @@index([observedAt])
+  @@map("supplier_balance_snapshots")
+}
+
+model SupplierTopup {
+  id                     String      @id @default(uuid())
+  supplierTransactionId  String      @unique @map("supplier_transaction_id")
+  amount                 Int
+  status                 TopupStatus @default(CREATED)
+  qrStringEnc            String?     @map("qr_string_enc")
+  balanceBefore          Int?        @map("balance_before")
+  createdById            String?     @map("created_by")
+  createdAt              DateTime    @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt              DateTime    @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  createdBy User? @relation("TopupCreatedBy", fields: [createdById], references: [id])
+
+  @@map("supplier_topups")
+}
+
+model SyncRun {
+  id         String     @id @default(uuid())
+  type       String
+  startedAt  DateTime   @default(now()) @map("started_at") @db.Timestamptz(3)
+  finishedAt DateTime?  @map("finished_at") @db.Timestamptz(3)
+  status     SyncStatus @default(RUNNING)
+  summary    Json?
+
+  @@index([type, startedAt])
+  @@map("sync_runs")
+}
+
+// ---------- Pasca-penjualan, notifikasi, audit ----------
+
+model WarrantyClaim {
+  id           String      @id @default(uuid())
+  orderItemId  String      @map("order_item_id")
+  userId       String      @map("user_id")
+  reason       String
+  evidencePaths String[]   @map("evidence_paths")
+  status       ClaimStatus @default(OPEN)
+  adminNote    String?     @map("admin_note")
+  decidedById  String?     @map("decided_by")
+  decidedAt    DateTime?   @map("decided_at") @db.Timestamptz(3)
+  createdAt    DateTime    @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt    DateTime    @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  orderItem OrderItem @relation(fields: [orderItemId], references: [id])
+  user      User      @relation(fields: [userId], references: [id])
+
+  @@index([orderItemId])
+  @@index([status])
+  @@map("warranty_claims")
+}
+
+model Refund {
+  id              String       @id @default(uuid())
+  orderId         String       @map("order_id")
+  orderItemId     String?      @map("order_item_id")
+  paymentId       String?      @map("payment_id")
+  amount          Int
+  method          RefundMethod @default(MANUAL)
+  status          RefundStatus @default(REFUND_PENDING)
+  partnerRefundNo String?      @unique @map("partner_refund_no")
+  proofNote       String?      @map("proof_note")
+  requestedById   String?      @map("requested_by")
+  processedById   String?      @map("processed_by")
+  createdAt       DateTime     @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt       DateTime     @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  order   Order    @relation(fields: [orderId], references: [id])
+  orderItem OrderItem? @relation(fields: [orderItemId], references: [id])
+  payment Payment?   @relation(fields: [paymentId], references: [id])
+
+  @@index([orderId])
+  @@index([status])
+  @@map("refunds")
+}
+
+model Notification {
+  id                String             @id @default(uuid())
+  userId            String             @map("user_id")
+  channel           NotificationChannel
+  template          String
+  payload           Json
+  status            NotificationStatus @default(QUEUED)
+  attempts          Int                @default(0)
+  providerMessageId String?            @map("provider_message_id")
+  error             String?
+  createdAt         DateTime           @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt         DateTime           @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  user User @relation(fields: [userId], references: [id])
+
+  @@index([status])
+  @@map("notifications")
+}
+
+model Alert {
+  id              String        @id @default(uuid())
+  severity        AlertSeverity
+  type            String
+  message         String
+  acknowledgedById String?      @map("acknowledged_by")
+  acknowledgedAt  DateTime?     @map("acknowledged_at") @db.Timestamptz(3)
+  dedupeKey       String?       @unique @map("dedupe_key")
+  createdAt       DateTime      @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  acknowledgedBy User? @relation("AlertAcknowledgedBy", fields: [acknowledgedById], references: [id])
+
+  @@index([severity, createdAt])
+  @@map("alerts")
+}
+
+model AuditLog {
+  id         String   @id @default(uuid())
+  actorId    String?  @map("actor_id")
+  action     String
+  entityType String   @map("entity_type")
+  entityId   String   @map("entity_id")
+  before     Json?
+  after      Json?
+  ip         String?
+  createdAt  DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  actor User? @relation(fields: [actorId], references: [id])
+
+  @@index([entityType, entityId])
+  @@index([createdAt])
+  @@map("audit_logs")
+}

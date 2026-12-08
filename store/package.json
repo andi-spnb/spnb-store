@@ -1,0 +1,47 @@
+{
+  "name": "spnb-store",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "next dev -p 3010",
+    "build": "next build",
+    "start": "next start -p 3010",
+    "typecheck": "tsc --noEmit",
+    "db:migrate": "prisma migrate dev",
+    "db:deploy": "prisma migrate deploy",
+    "db:studio": "prisma studio",
+    "db:seed": "tsx prisma/seed.ts",
+    "sync": "tsx scripts/sync-catalog.ts",
+    "wa:drain": "tsx scripts/drain-notifications.ts",
+    "role": "tsx scripts/set-role.ts",
+    "pay:sweep": "tsx scripts/sweep-payments.ts",
+    "stock:audit": "tsx scripts/stock-audit.ts",
+    "doku:check": "tsx scripts/doku-check.ts",
+    "sync-diff": "tsx scripts/sync-diff.ts"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "^7.10.1",
+    "better-auth": "^1.7.29",
+    "dotenv": "^18.0.10",
+    "next": "^16.5.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "prisma": "^7.10.1",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "prisma": {
+    "seed": "tsx prisma/seed.ts"
+  }
+}

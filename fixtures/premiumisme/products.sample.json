@@ -1,0 +1,477 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": "69bf2defe9112ff55c0868c2",
+      "nama": "Account Basic",
+      "deskripsi": "Non-Premium & Private",
+      "stok": 4611,
+      "terjual": 3667,
+      "variasi": [
+        { "nama": "Bstation", "harga": 1000, "stok": 120 },
+        { "nama": "Canva", "harga": 1000, "stok": 96 },
+        { "nama": "Duolingo", "harga": 1000, "stok": 69 },
+        { "nama": "IQIYI", "harga": 1000, "stok": 48 },
+        { "nama": "Meitu", "harga": 1000, "stok": 3802 },
+        { "nama": "Scribd", "harga": 1000, "stok": 73 },
+        { "nama": "Wink", "harga": 1000, "stok": 103 },
+        { "nama": "Zoom", "harga": 1000, "stok": 300 }
+      ]
+    },
+    {
+      "id": "6a17e3acc5e0f265000947f2",
+      "nama": "Adobe Express",
+      "deskripsi": "Premium & Private",
+      "stok": 59,
+      "terjual": 5363,
+      "variasi": [
+        { "nama": "6 Bulan ∙ 1 pcs", "harga": 10000, "stok": 50 },
+        { "nama": "6 Bulan ∙ 5 pcs", "harga": 40000, "stok": 9 }
+      ]
+    },
+    {
+      "id": "67d632610f794bc6eedbd18b",
+      "nama": "Alight Motion",
+      "deskripsi": "Pro & Private",
+      "stok": 181,
+      "terjual": 200601,
+      "variasi": [
+        { "nama": "1 Tahun ∙ 1 Akun", "harga": 2500, "stok": 74 },
+        { "nama": "1 Tahun ∙ 5 Akun", "harga": 7000, "stok": 7 },
+        { "nama": "1 Tahun ∙ 10 Akun", "harga": 10000, "stok": 100 }
+      ]
+    },
+    {
+      "id": "6a51c92f0ff30418d8096302",
+      "nama": "Apple Music",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 67,
+      "terjual": 1058,
+      "variasi": [
+        { "nama": "1 Bulan ∙ 1 Akun", "harga": 5000, "stok": 66 },
+        { "nama": "1 Bulan ∙ 5 Akun", "harga": 17000, "stok": 1 }
+      ]
+    },
+    {
+      "id": "6ad0e21f44c014e22b0d7554",
+      "nama": "CamScanner",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 21,
+      "terjual": 49,
+      "variasi": [
+        { "nama": "1 Bulan ∙ 1 Akun", "harga": 5000, "stok": 14 },
+        { "nama": "1 Bulan ∙ 5 Akun", "harga": 20000, "stok": 3 },
+        { "nama": "1 Bulan ∙ 10 Akun", "harga": 25000, "stok": 4 }
+      ]
+    },
+    {
+      "id": "67821db729419145bc469457",
+      "nama": "Canva",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 428,
+      "terjual": 1334125,
+      "variasi": [
+        { "nama": "1 Bulan ∙ 1 Akun", "harga": 4000, "stok": 104 },
+        { "nama": "1 Bulan ∙ 5 Akun", "harga": 18000, "stok": 15 },
+        { "nama": "Lifetime ∙ Famhead", "harga": 650000, "stok": 15 },
+        { "nama": "Lifetime ∙ Member", "harga": 10000, "stok": 294 }
+      ]
+    },
+    {
+      "id": "6a073a934035ca97820aae64",
+      "nama": "CapCut Individual",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 62,
+      "terjual": 12544,
+      "variasi": [
+        { "nama": "Pro • 1 Minggu", "harga": 4000, "stok": 0 },
+        { "nama": "Pro ∙ 1 Bulan", "harga": 23000, "stok": 25 },
+        { "nama": "Pro ∙ 7 Bulan", "harga": 150000, "stok": 29 },
+        { "nama": "Pro ∙ 12 Bulan", "harga": 295000, "stok": 8 }
+      ]
+    },
+    {
+      "id": "67ff67f8d6120e15b3496b6f",
+      "nama": "CapCut Team",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 7,
+      "terjual": 18967953,
+      "variasi": [
+        { "nama": "Pro ∙ 1 Bulan", "harga": 24000, "stok": 7 }
+      ]
+    },
+    {
+      "id": "68f0ce531228af4aaa0e27a2",
+      "nama": "ChatGPT",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 119,
+      "terjual": 753039,
+      "variasi": [
+        { "nama": "Plus ∙ 1 Bulan (private)", "harga": 100000, "stok": 0 },
+        { "nama": "Plus ∙ 1 Hari (sharing)", "harga": 10000, "stok": 119 }
+      ]
+    },
+    {
+      "id": "6ac810236598fac22704f454",
+      "nama": "DANA Fresh",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 40,
+      "terjual": 264,
+      "variasi": [
+        { "nama": "Dana ∙ (fresh akun)", "harga": 3500, "stok": 40 }
+      ]
+    },
+    {
+      "id": "6b0acd02b0087d3eff0a3af2",
+      "nama": "Disney+",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 103,
+      "terjual": 2,
+      "variasi": [
+        { "nama": "Premium • 1 Bulan (private)", "harga": 59000, "stok": 95 },
+        { "nama": "Premium • 1 Bulan (sharing)", "harga": 15000, "stok": 8 }
+      ]
+    },
+    {
+      "id": "6aa5fb466598fac22704f452",
+      "nama": "Duolingo",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 930,
+      "terjual": 310,
+      "variasi": [
+        { "nama": "Super ∙ 1 Bulan (famhead)", "harga": 2000, "stok": 485 },
+        { "nama": "Super ∙ 1 Bulan (indplan)", "harga": 1500, "stok": 445 }
+      ]
+    },
+    {
+      "id": "6972e23f86b1707c4ab420c4",
+      "nama": "Email Fresh",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 384,
+      "terjual": 397396,
+      "variasi": [
+        { "nama": "Gmail | 1 Akun", "harga": 7000, "stok": 42 },
+        { "nama": "Gmail | 5 Akun", "harga": 32000, "stok": 7 },
+        { "nama": "Gmail | 10 Akun", "harga": 62000, "stok": 3 },
+        { "nama": "Hotmail | 1 Akun", "harga": 1000, "stok": 90 },
+        { "nama": "Hotmail | 5 Akun", "harga": 3500, "stok": 169 },
+        { "nama": "Outlook | 1 Akun", "harga": 1000, "stok": 24 },
+        { "nama": "Outlook | 5 Akun", "harga": 3500, "stok": 49 }
+      ]
+    },
+    {
+      "id": "68cb7df249b413be5b3ee624",
+      "nama": "GSuite Payment",
+      "deskripsi": "S&K / T&C : premiumisme.co",
+      "stok": 539,
+      "terjual": 4639607,
+      "variasi": [
+        { "nama": "Paysafe ∙ 1 Hari", "harga": 1000, "stok": 539 }
+      ]
+    },
+    {
+      "id": "6a9af32b0e5cdc02ed03b922",
+      "nama": "Gemini Account",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 6,
+      "terjual": 581,
+      "variasi": [
+        { "nama": "Plus ∙ 6 Bulan", "harga": 25000, "stok": 6 }
+      ]
+    },
+    {
+      "id": "6abd1b7d44c014e22b0d7553",
+      "nama": "Gemini Link",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 28,
+      "terjual": 336,
+      "variasi": [
+        { "nama": "Plus • 1 Tahun (1 pcs)", "harga": 6000, "stok": 21 },
+        { "nama": "Plus • 1 Tahun (5 pcs)", "harga": 23000, "stok": 7 }
+      ]
+    },
+    {
+      "id": "699fa04686b1707c4a3565d2",
+      "nama": "Getcontact",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 317,
+      "terjual": 9922,
+      "variasi": [
+        { "nama": "1 Bulan | Manual", "harga": 5000, "stok": 317 }
+      ]
+    },
+    {
+      "id": "6a7d3f7b25331568c50b5a82",
+      "nama": "Google Drive",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 0,
+      "terjual": 79,
+      "variasi": [
+        { "nama": "6 Bulan | 500 GB", "harga": 35000, "stok": 0 }
+      ]
+    },
+    {
+      "id": "6a3950f9a55fb7e11e0c3943",
+      "nama": "HBO Max",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 79,
+      "terjual": 927,
+      "variasi": [
+        { "nama": "Premium ∙ 1 Bulan (1 akun)", "harga": 30000, "stok": 42 },
+        { "nama": "Premium ∙ 1 Bulan (5 akun)", "harga": 125000, "stok": 7 },
+        { "nama": "Standard ∙ 1 Bulan (1 akun)", "harga": 9000, "stok": 25 },
+        { "nama": "Standard ∙ 1 Bulan (5 akun)", "harga": 40000, "stok": 5 }
+      ]
+    },
+    {
+      "id": "6ac274158952e02e190b0712",
+      "nama": "IQIYI",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 86,
+      "terjual": 463,
+      "variasi": [
+        { "nama": "1 Bulan • 1 pcs", "harga": 15000, "stok": 77 },
+        { "nama": "1 Bulan • 5 pcs", "harga": 73000, "stok": 6 },
+        { "nama": "1 Bulan • 10 pcs", "harga": 147000, "stok": 3 }
+      ]
+    },
+    {
+      "id": "6abb2cdcc1ab87182c0e8dd2",
+      "nama": "LokLok",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 28,
+      "terjual": 111,
+      "variasi": [
+        { "nama": "1 Bulan | Website", "harga": 5000, "stok": 28 }
+      ]
+    },
+    {
+      "id": "69d3348838364ad88205ebb3",
+      "nama": "MS Office 365",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 42,
+      "terjual": 1377,
+      "variasi": [
+        { "nama": "1 Bulan Head | 1 Akun", "harga": 5000, "stok": 34 },
+        { "nama": "1 Bulan Head | 5 Akun", "harga": 20000, "stok": 4 },
+        { "nama": "1 Bulan Head | 10 Akun", "harga": 25000, "stok": 4 }
+      ]
+    },
+    {
+      "id": "6a35c62ba55fb7e11e0c3942",
+      "nama": "Meitu VIP+",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 22,
+      "terjual": 1257,
+      "variasi": [
+        { "nama": "14D VIP+ | 1 Akun", "harga": 3000, "stok": 18 },
+        { "nama": "14D VIP+ | 5 Akun", "harga": 15000, "stok": 4 }
+      ]
+    },
+    {
+      "id": "6abdf6190381d2116f032162",
+      "nama": "Netflix",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 96,
+      "terjual": 430,
+      "variasi": [
+        { "nama": "1 Bulan | 1P 1U", "harga": 35000, "stok": 48 },
+        { "nama": "1 Bulan | 1P 2U", "harga": 20000, "stok": 48 }
+      ]
+    },
+    {
+      "id": "69c83a7ea5367e31e1052d35",
+      "nama": "Perplexity AI",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 246,
+      "terjual": 1357,
+      "variasi": [
+        { "nama": "1 Bulan | Sharing", "harga": 25000, "stok": 123 },
+        { "nama": "1 Minggu | Sharing", "harga": 10000, "stok": 123 }
+      ]
+    },
+    {
+      "id": "6a1bbad22e7cf57f7f0c5c02",
+      "nama": "PicsArt",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 26,
+      "terjual": 736,
+      "variasi": [
+        { "nama": "3 Hari | 1 Akun", "harga": 3999, "stok": 24 },
+        { "nama": "3 Hari | 5 Akun", "harga": 10000, "stok": 2 }
+      ]
+    },
+    {
+      "id": "684c3872df5d7616d3044939",
+      "nama": "Prime Video",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 70,
+      "terjual": 439787,
+      "variasi": [
+        { "nama": "1 Bulan • 1 pcs", "harga": 5000, "stok": 25 },
+        { "nama": "1 Bulan • 5 pcs", "harga": 20000, "stok": 4 },
+        { "nama": "1 Bulan • 10 pcs", "harga": 34500, "stok": 2 },
+        { "nama": "Private • 5 Bulan", "harga": 15000, "stok": 39 }
+      ]
+    },
+    {
+      "id": "66ec2e615af446f2bb1e46fa",
+      "nama": "Scribd",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 16,
+      "terjual": 124993,
+      "variasi": [
+        { "nama": "1 Bulan | 1 Akun", "harga": 5000, "stok": 6 },
+        { "nama": "1 Bulan | 5 Akun", "harga": 15000, "stok": 10 }
+      ]
+    },
+    {
+      "id": "6ac07ccbb63e7e847b075ec4",
+      "nama": "Spotify Account",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 181,
+      "terjual": 730,
+      "variasi": [
+        { "nama": "1 Bulan • 1 pcs", "harga": 11500, "stok": 173 },
+        { "nama": "1 Bulan • 5 pcs", "harga": 56000, "stok": 4 },
+        { "nama": "1 Bulan • 10 pcs", "harga": 115000, "stok": 4 }
+      ]
+    },
+    {
+      "id": "698780e886b1707c4a65a734",
+      "nama": "Spotify Link",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 695,
+      "terjual": 133461,
+      "variasi": [
+        { "nama": "1 Bulan | Student", "harga": 1250, "stok": 695 }
+      ]
+    },
+    {
+      "id": "6a4d1203628d41c1520bbcf2",
+      "nama": "VIU",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 179,
+      "terjual": 228,
+      "variasi": [
+        { "nama": "Lifetime | Private", "harga": 8000, "stok": 179 }
+      ]
+    },
+    {
+      "id": "6a0350524035ca97820aae62",
+      "nama": "VPN Express",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 28,
+      "terjual": 3533,
+      "variasi": [
+        { "nama": "3 Hari | 1 Akun", "harga": 3999, "stok": 27 },
+        { "nama": "3 Hari | 5 Akun", "harga": 15000, "stok": 1 }
+      ]
+    },
+    {
+      "id": "6798aacb843cdd666a3ac23a",
+      "nama": "VPN HMA",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 2,
+      "terjual": 262311,
+      "variasi": [
+        { "nama": "1 Bulan | 1 Akun", "harga": 5000, "stok": 2 },
+        { "nama": "1 Bulan | 5 Akun", "harga": 15000, "stok": 0 },
+        { "nama": "1 Bulan | 10 Akun", "harga": 25000, "stok": 0 }
+      ]
+    },
+    {
+      "id": "6a7aa815030341642a016e32",
+      "nama": "VPN Nord",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 7,
+      "terjual": 608,
+      "variasi": [
+        { "nama": "Premium ∙ 1 Bulan", "harga": 20000, "stok": 7 }
+      ]
+    },
+    {
+      "id": "6ad85982307c1937ea044ac2",
+      "nama": "VPN Proton",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 11,
+      "terjual": 135,
+      "variasi": [
+        { "nama": "1 Bulan | 1 Akun", "harga": 25000, "stok": 3 },
+        { "nama": "1 Bulan | 5 Akun", "harga": 115000, "stok": 8 }
+      ]
+    },
+    {
+      "id": "685a0c0de6feb4b542da124f",
+      "nama": "VPN Surfshark",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 186,
+      "terjual": 546627,
+      "variasi": [
+        { "nama": "1 Minggu | 1 Akun", "harga": 2500, "stok": 37 },
+        { "nama": "1 Minggu | 5 Akun", "harga": 10000, "stok": 3 },
+        { "nama": "3 Bulan | 1 Akun", "harga": 25000, "stok": 138 },
+        { "nama": "3 Bulan | 5 Akun", "harga": 123000, "stok": 8 }
+      ]
+    },
+    {
+      "id": "694732f386b1707c4a2c8d7f",
+      "nama": "Voucher",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 112,
+      "terjual": 63876,
+      "variasi": [
+        { "nama": "1 Hari | Capcut ID", "harga": 7000, "stok": 30 },
+        { "nama": "1 Hari | Capcut US", "harga": 5000, "stok": 29 },
+        { "nama": "3 Hari | Alight Motion", "harga": 10000, "stok": 18 },
+        { "nama": "7 Hari | Zoom", "harga": 5000, "stok": 35 }
+      ]
+    },
+    {
+      "id": "698e6dc886b1707c4a9cd8ba",
+      "nama": "WINK",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 11,
+      "terjual": 41623,
+      "variasi": [
+        { "nama": "7 Hari | Android", "harga": 5000, "stok": 11 }
+      ]
+    },
+    {
+      "id": "6ab6a031b63e7e847b075ec3",
+      "nama": "WeTV",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 7,
+      "terjual": 54,
+      "variasi": [
+        { "nama": "1 Bulan | Private", "harga": 23000, "stok": 7 }
+      ]
+    },
+    {
+      "id": "69c76af0a5367e31e1052d34",
+      "nama": "YouTube Premium",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 133,
+      "terjual": 7938,
+      "variasi": [
+        { "nama": "GSuite ∙ 1 Bulan (norenew)", "harga": 25000, "stok": 98 },
+        { "nama": "GSuite ∙ 1 Bulan (renew)", "harga": 15000, "stok": 35 }
+      ]
+    },
+    {
+      "id": "66e92e9b0b34f04593073440",
+      "nama": "Zoom",
+      "deskripsi": "S&K / T&C : snk.premiumisme.id",
+      "stok": 42,
+      "terjual": 962530,
+      "variasi": [
+        { "nama": "Pro • 1 Bulan (1 pcs)", "harga": 5000, "stok": 24 },
+        { "nama": "Pro • 1 Bulan (5 pcs)", "harga": 20000, "stok": 5 },
+        { "nama": "Pro • 1 Bulan (10 pcs)", "harga": 37000, "stok": 1 },
+        { "nama": "Pro • 2 Minggu (1 pcs)", "harga": 2500, "stok": 12 },
+        { "nama": "Pro • 2 Minggu (5 pcs)", "harga": 10000, "stok": 0 },
+        { "nama": "Pro • 2 Minggu (10 pcs)", "harga": 19000, "stok": 0 }
+      ]
+    }
+  ]
+}

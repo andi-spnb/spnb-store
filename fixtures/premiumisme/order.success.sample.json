@@ -1,0 +1,45 @@
+contoh hasil pembelian
+{
+  "success": true,
+  "data": {
+    "transaction_id": "API-1796045566316092760",
+    "product": "CapCut Individual",
+    "variation": "Pro • 1 Minggu",
+    "quantity": 1,
+    "unit_price": 4000,
+    "total": 4000,
+    "accounts": [
+      "brightpulse067@eljawir.com|@Masuk123"
+    ]
+  }
+}
+{
+  "success": true,
+  "data": {
+    "transaction_id": "API-1796018917283829710",
+    "product": "Account Basic",
+    "variation": "Canva",
+    "quantity": 1,
+    "unit_price": 1000,
+    "total": 1000,
+    "accounts": [
+      "ukbjnhyt@apkfor.co|Premium@1234"
+    ]
+  }
+}
+{
+  "success": true,
+  "data": {
+    "transaction_id": "API-18112026-DADB52",
+    "product": "Account Basic",
+    "variation": "Duolingo",
+    "quantity": 2,
+    "unit_price": 500,
+    "total": 1000,
+    "balance_after": 11500,
+    "accounts": [
+      "vpdivnbm@apkfor.co:Premium@123",
+      "aqtmvgtp@apkfor.co:Premium@123"
+    ]
+  }
+}

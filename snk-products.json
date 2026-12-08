@@ -1,0 +1,1569 @@
+[
+ {
+  "id": "account-basic",
+  "title": "Account Basic",
+  "category": "Layanan Dasar",
+  "numStr": "01",
+  "detailProduk": [
+   "Tipe Akun: Basic (Non-Premium)",
+   "Perangkat: Sesuai Aplikasi"
+  ],
+  "daftarAkun": [
+   "Aplikasi Streaming Video & Film",
+   "Aplikasi Streaming Musik",
+   "Aplikasi Desain & Kreatif",
+   "Aplikasi Edukasi & Produktivitas"
+  ],
+  "benefitItems": [
+   "Akses fitur dasar aplikasi.",
+   "Dapat digunakan pada perangkat yang didukung."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi resmi sesuai produk yang dibeli.",
+   "Pilih opsi Log In / Masuk.",
+   "Masukkan email dan kata sandi yang telah diberikan.",
+   "Pastikan informasi akun sudah sesuai sebelum melanjutkan.",
+   "Akun siap digunakan untuk menikmati layanan yang tersedia."
+  ],
+  "ketentuan": [
+   "Gunakan akun sesuai kapasitas perangkat yang ditentukan.",
+   "Dilarang mengubah email atau kata sandi akun.",
+   "Dilarang membagikan informasi login kepada pihak lain.",
+   "Patuhi seluruh panduan penggunaan yang telah diberikan."
+  ],
+  "garansi": [
+   "Garansi berlaku jika akun tidak dapat diakses sejak awal pembelian.",
+   "Wajib melampirkan bukti kendala berupa tangkapan layar atau video.",
+   "Klaim diproses oleh admin setelah data terverifikasi.",
+   "Garansi tidak berlaku jika terjadi pelanggaran aturan penggunaan."
+  ]
+ },
+ {
+  "id": "gsuite-payment",
+  "title": "GSuite Payment",
+  "category": "Layanan Dasar",
+  "numStr": "12",
+  "detailProduk": [
+   "Tipe Akun: Private (Payment Paysafe / Gopay)",
+   "Durasi: 1 Hari",
+   "Perangkat: Android"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Mendukung aktivasi free trial Google Play.",
+   "Menggunakan metode pembayaran Paysafe / GoPay.",
+   "Akun bersifat private (individual).",
+   "Durasi penggunaan selama 1 hari.",
+   "Praktis untuk kebutuhan aktivasi trial."
+  ],
+  "caraAktivasi": [
+   "Login menggunakan akun GSuite yang diberikan setelah pembelian.",
+   "Buka aplikasi Google Play Store.",
+   "Pilih layanan yang menyediakan opsi free trial.",
+   "Pilih metode pembayaran Paysafe / GoPay yang tersedia.",
+   "Selesaikan proses aktivasi trial."
+  ],
+  "ketentuan": [
+   "Maksimal masuk pada 1 perangkat.",
+   "Dilarang mengubah informasi akun.",
+   "Dilarang membagikan akses tanpa izin.",
+   "Hubungi admin jika mengalami kendala."
+  ],
+  "garansi": [
+   "Garansi berlaku apabila akun belum terhubung dengan Paysafe / GoPay.",
+   "Wajib melampirkan bukti berupa tangkapan layar.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Garansi tidak berlaku untuk kendala di luar ketentuan tersebut."
+  ]
+ },
+ {
+  "id": "getcontact",
+  "title": "Getcontact",
+  "category": "Layanan Dasar",
+  "numStr": "15",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual)",
+   "Durasi: 1 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Akses fitur GetContact Premium.",
+   "Melihat siapa yang mencari nomor Anda.",
+   "Melihat tag nama pada nomor telepon.",
+   "Identifikasi nomor tidak dikenal.",
+   "Nikmati fitur Premium tanpa batasan standar."
+  ],
+  "caraAktivasi": [
+   "Siapkan nomor yang ingin di-upgrade.",
+   "Pastikan nomor GetContact sama dengan nomor WhatsApp.",
+   "Hubungi admin melalui WhatsApp.",
+   "Kirimkan nomor yang akan di-upgrade.",
+   "Tunggu proses upgrade oleh admin hingga selesai."
+  ],
+  "ketentuan": [
+   "Nomor GetContact wajib sama dengan nomor WhatsApp.",
+   "Pastikan nomor dalam keadaan aktif.",
+   "Proses upgrade dilakukan secara manual oleh admin.",
+   "Tidak menerima perubahan nomor setelah proses upgrade.",
+   "Hubungi admin apabila mengalami kendala."
+  ],
+  "garansi": [
+   "Berlaku untuk kendala backfree.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Tidak berlaku jika melanggar ketentuan penggunaan."
+  ]
+ },
+ {
+  "id": "gmail-fresh",
+  "title": "Gmail Fresh",
+  "category": "Layanan Dasar",
+  "numStr": "16",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual)",
+   "Pilihan Domain: @gmail.com / @hotmail.com / @outlook.com",
+   "Perangkat: Semua Perangkat"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Akun email fresh dan belum pernah digunakan.",
+   "Belum terdaftar pada layanan lain.",
+   "Akun bersifat private (individual).",
+   "Dapat digunakan untuk berbagai kebutuhan registrasi.",
+   "Tersedia pilihan domain Gmail, Hotmail, dan Outlook."
+  ],
+  "caraAktivasi": [
+   "Buka layanan email sesuai domain akun.",
+   "Pilih opsi Log In / Masuk.",
+   "Masukkan email dan kata sandi yang diberikan.",
+   "Selesaikan proses login.",
+   "Akun siap digunakan."
+  ],
+  "ketentuan": [
+   "Akun hanya untuk penggunaan pribadi.",
+   "Dilarang menggunakan email untuk tindakan ilegal atau kejahatan.",
+   "Dilarang melakukan spam, penipuan, atau aktivitas merugikan.",
+   "Segala aktivitas dan penggunaan akun menjadi tanggung jawab pembeli.",
+   "Pembeli bertanggung jawab penuh atas keamanan akun."
+  ],
+  "garansi": [
+   "Garansi saat pertama login",
+   "Wajib login dihari yang sama saat pembelian.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Garansi tidak berlaku setelah akun berhasil digunakan."
+  ]
+ },
+ {
+  "id": "voucher",
+  "title": "Voucher",
+  "category": "Layanan Dasar",
+  "numStr": "36",
+  "detailProduk": [
+   "Tipe Produk: Voucher (Akses ke BOT Telegram)",
+   "Perangkat: Sesuai Aplikasi",
+   "DAFTAR BOT",
+   "1. Alight Motion",
+   "2. CapCut ID",
+   "3. CapCut US",
+   "4. Zoom"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Mendapatkan akses ke BOT Telegram sesuai pilihan.",
+   "Proses penggunaan melalui BOT Telegram.",
+   "Mendukung berbagai kebutuhan aplikasi.",
+   "Akses sesuai masa berlaku voucher.",
+   "Praktis digunakan tanpa perlu proses aktivasi akun aplikasi."
+  ],
+  "caraAktivasi": [
+   "Buka BOT Telegram sesuai pilihan produk.",
+   "Pilih menu redeem voucher.",
+   "Masukkan kode voucher yang diberikan.",
+   "Ikuti instruksi hingga akses BOT berhasil diaktifkan.",
+   "Pembelian berarti menyetujui panduan dan ketentuan penggunaan."
+  ],
+  "ketentuan": [
+   "Voucher hanya berlaku untuk BOT yang dipilih.",
+   "Kode voucher hanya dapat digunakan satu kali.",
+   "Pastikan memilih BOT yang sesuai sebelum redeem.",
+   "Voucher yang berhasil diredeem tidak dapat dipindahkan.",
+   "Pembelian berarti menyetujui panduan dan ketentuan penggunaan."
+  ],
+  "garansi": [
+   "Garansi berlaku apabila voucher tidak dapat diredeem.",
+   "Klaim wajib menyertakan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Garansi tidak berlaku apabila voucher berhasil diredeem."
+  ]
+ },
+ {
+  "id": "apple-music",
+  "title": "Apple Music",
+  "category": "Musik",
+  "numStr": "02",
+  "detailProduk": [
+   "Tipe Akun: Private (Keluarga)",
+   "Durasi: 1 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Akses penuh ke jutaan lagu tanpa jeda iklan.",
+   "Dukungan kualitas audio Lossless dan Spatial Audio.",
+   "Fitur download lagu untuk didengarkan secara offline.",
+   "Dapat digunakan di perangkat iOS, Android, maupun PC."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi resmi Apple Music.",
+   "Pilih opsi Log In / Masuk.",
+   "Masukkan email dan kata sandi yang telah diberikan.",
+   "Pastikan informasi akun sudah sesuai sebelum melanjutkan.",
+   "Akun siap digunakan untuk menikmati layanan yang tersedia."
+  ],
+  "ketentuan": [
+   "Maksimal masuk pada 1 perangkat per akun.",
+   "Dilarang mengubah data profil atau kata sandi akun.",
+   "Dilarang membagikan akses akun kepada pihak lain.",
+   "Hubungi admin jika mengalami kendala saat masuk."
+  ],
+  "garansi": [
+   "Garansi berlaku jika terjadi kendala akses selama masa aktif.",
+   "Wajib melampirkan bukti kendala berupa tangkapan layar.",
+   "Klaim diproses maksimal 1x24 jam setelah laporan diterima.",
+   "Garansi hangus jika melanggar ketentuan penggunaan."
+  ]
+ },
+ {
+  "id": "spotify-account",
+  "title": "Spotify Account",
+  "category": "Musik",
+  "numStr": "29",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual / Keluarga)",
+   "Durasi: 1 Bulan / 2 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Dengarkan musik tanpa gangguan iklan.",
+   "Download lagu untuk didengarkan secara offline.",
+   "Lewati lagu tanpa batas.",
+   "Nikmati kualitas audio lebih tinggi.",
+   "Putar lagu sesuai keinginan tanpa mode acak."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi atau situs resmi Spotify.",
+   "Pilih opsi Log In / Masuk.",
+   "Masukkan email dan kata sandi akun yang diberikan.",
+   "Selesaikan proses login sesuai instruksi yang muncul.",
+   "Spotify siap digunakan."
+  ],
+  "ketentuan": [
+   "Maksimal masuk pada 1 perangkat.",
+   "Dilarang mengubah informasi akun.",
+   "Dilarang membagikan akses tanpa izin.",
+   "Hubungi admin jika mengalami kendala."
+  ],
+  "garansi": [
+   "Berlaku untuk kendala backfree.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Tidak berlaku jika melanggar ketentuan penggunaan."
+  ]
+ },
+ {
+  "id": "spotify-link",
+  "title": "Spotify Link",
+  "category": "Musik",
+  "numStr": "28",
+  "detailProduk": [
+   "Tipe Akun: Link Redeem (Pelajar)",
+   "Durasi: 1 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Dengarkan jutaan lagu tanpa iklan.",
+   "Nikmati musik tanpa koneksi internet (offline).",
+   "Lewati lagu tanpa batas.",
+   "Nikmati kualitas audio yang lebih tinggi.",
+   "Akses fitur Spotify Premium dengan harga khusus pelajar."
+  ],
+  "caraAktivasi": [
+   "Buka link redeem Spotify melalui browser.",
+   "Login menggunakan akun Spotify.",
+   "Ikuti instruksi aktivasi dan verifikasi pelajar melalui SheerID.",
+   "Selesaikan proses aktivasi hingga Premium Student aktif.",
+   "Pembelian dianggap sebagai persetujuan atas panduan aktivasi dan penggunaan."
+  ],
+  "ketentuan": [
+   "Gunakan akun Spotify yang ingin diaktifkan.",
+   "Pastikan akun memenuhi persyaratan Premium Student.",
+   "Link redeem hanya dapat digunakan sesuai ketentuan.",
+   "Pastikan proses verifikasi pelajar dilakukan dengan benar.",
+   "Pembelian berarti menyetujui panduan dan ketentuan penggunaan."
+  ],
+  "garansi": [
+   "Garansi berlaku apabila link redeem tidak dapat digunakan.",
+   "Masa klaim maksimal 3 hari setelah pembelian.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin."
+  ]
+ },
+ {
+  "id": "alight-motion",
+  "title": "Alight Motion",
+  "category": "Desain & Kreatif",
+  "numStr": "03",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual)",
+   "Durasi: 6 Bulan / 1 Tahun",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Akses seluruh efek dan preset premium.",
+   "Ekspor video tanpa watermark dalam resolusi tinggi.",
+   "Dukungan layer grafis, video, dan audio tanpa batas.",
+   "Fitur keyframe animation dan kurva gerak profesional."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi resmi Alight Motion.",
+   "Pilih opsi Log In / Masuk.",
+   "Masukkan email dan kata sandi yang telah diberikan.",
+   "Pastikan status keanggotaan premium telah aktif.",
+   "Aplikasi siap digunakan untuk membuat karya animasi."
+  ],
+  "ketentuan": [
+   "Gunakan hanya pada perangkat utama yang didaftarkan.",
+   "Dilarang menggunakan preset bajakan yang merusak akun.",
+   "Dilarang mengubah kredensial akun yang telah diberikan.",
+   "Konsultasikan kendala rendering kepada admin bila diperlukan."
+  ],
+  "garansi": [
+   "Garansi mencakup akun backfree selama durasi aktif.",
+   "Klaim wajib disertai rekaman layar atau foto kendala.",
+   "Penggantian akun diproses setelah verifikasi sistem.",
+   "Tidak berlaku untuk kendala yang disebabkan spesifikasi perangkat."
+  ]
+ },
+ {
+  "id": "canva",
+  "title": "Canva",
+  "category": "Desain & Kreatif",
+  "numStr": "06",
+  "detailProduk": [
+   "Tipe Akun: Private (Keluarga & Pelajar)",
+   "Durasi: 1 Bulan / Lifetime",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Akses 100+ juta foto, video, audio, dan grafis premium.",
+   "Fitur Penghapus Latar Belakang foto & video instan.",
+   "Magic Resize untuk mengubah ukuran desain sekali klik.",
+   "Brand Kit lengkap dengan palet warna dan font khusus.",
+   "Unduh desain dalam format SVG resolusi tinggi transparan."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi resmi Canva.",
+   "Pilih opsi Log In / Masuk.",
+   "Masukkan email dan kata sandi yang telah diberikan.",
+   "Beralih ke Tim / Ruang Kerja Premiumisme yang ditunjuk.",
+   "Desain kreatif siap dibuat tanpa batasan fitur."
+  ],
+  "ketentuan": [
+   "Dilarang menghapus anggota tim lain dalam ruang kerja.",
+   "Gunakan folder pribadi untuk menyimpan proyek desain.",
+   "Dilarang merusak atau mengganti pengaturan Brand Kit tim.",
+   "Patuhi kebijakan hak cipta karya desain yang berlaku."
+  ],
+  "garansi": [
+   "Garansi lifetime selama 3 Bulan",
+   "Garansi aktif kembali jika tim Canva mengalami reorganisasi.",
+   "Wajib melampirkan screenshot halaman beranda Canva.",
+   "Proses reinvite atau akun baru dilakukan dalam hitungan menit.",
+   "Garansi tidak mencakup desain yang terhapus karena kelalaian pribadi.",
+   "Garansi lifetime mengikuti ketentuan operasional platform Canva."
+  ]
+ },
+ {
+  "id": "capcut-individual",
+  "title": "CapCut Individual",
+  "category": "Desain & Kreatif",
+  "numStr": "07",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual)",
+   "Durasi: 1 Minggu / 1 Bulan / 3 Bulan / 7 Bulan / 1 Tahun",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Akses seluruh transisi, filter, dan efek CapCut Pro.",
+   "Auto-caption teks suara otomatis bahasa Indonesia.",
+   "Penghapus latar belakang video presisi berbasis AI.",
+   "Ekspor video hingga 4K 60fps tanpa watermark."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi atau situs resmi CapCut.",
+   "Pilih opsi Log In / Masuk.",
+   "Masukkan email dan kata sandi yang telah diberikan.",
+   "Konfirmasi status CapCut Pro telah aktif di menu profil.",
+   "Mulai proses editing video dengan seluruh fitur Pro terbuka."
+  ],
+  "ketentuan": [
+   "Hanya digunakan pada 1 perangkat utama milik pembeli.",
+   "Dilarang membagikan kode login atau sandi kepada pihak lain.",
+   "Dilarang mengubah nama atau detail profil akun.",
+   "Gunakan fitur AI sesuai batas kuota harian platform."
+  ],
+  "garansi": [
+   "Berlaku untuk kendala backfree  1 Bulan.",
+   "Klaim diproses cepat dengan bukti tangkapan layar status Pro.",
+   "Penggantian akses jika terjadi logout massal dari sistem.",
+   "Garansi hangus jika ditemukan pelanggaran multi-login perangkat."
+  ]
+ },
+ {
+  "id": "capcut-team",
+  "title": "CapCut Team",
+  "category": "Desain & Kreatif",
+  "numStr": "08",
+  "detailProduk": [
+   "Tipe Akun: Private (Team)",
+   "Durasi: 1 Minggu / 1 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Seluruh fitur CapCut Pro terbuka untuk anggota ruang kerja.",
+   "Kolaborasi proyek video bersama anggota tim.",
+   "Penyimpanan cloud bersama untuk aset video.",
+   "Ekspor video resolusi tinggi tanpa tanda air."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi atau situs resmi CapCut.",
+   "Pilih opsi Log In / Masuk.",
+   "Masukkan email dan kata sandi yang telah diberikan.",
+   "Pilih Ruang Kerja Tim yang telah disiapkan.",
+   "Aplikasi siap digunakan untuk proyek kolaborasi tim."
+  ],
+  "ketentuan": [
+   "Dilarang mengutak-atik susunan keanggotaan tim.",
+   "Hormati file proyek milik anggota tim lain.",
+   "Dilarang mengubah password akun admin tim.",
+   "Gunakan fitur ekspor sesuai kebutuhan wajar."
+  ],
+  "garansi": [
+   "Berlaku untuk kendala backfree 25 Hari.",
+   "Wajib melampirkan bukti screenshot kendala pada aplikasi.",
+   "Klaim ditangani oleh admin dalam jam operasional kerja.",
+   "Garansi tidak mencakup kelalaian dalam mengelola file tim."
+  ]
+ },
+ {
+  "id": "meitu",
+  "title": "Meitu",
+  "category": "Desain & Kreatif",
+  "numStr": "21",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual)",
+   "Durasi: 1 Minggu / 2 Minggu",
+   "Perangkat: Android / iOS"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Akses fitur editing premium Meitu.",
+   "Gunakan filter dan efek eksklusif.",
+   "Akses berbagai pilihan makeup virtual.",
+   "Gunakan fitur retouch wajah dan tubuh.",
+   "Nikmati berbagai tools editing tanpa batasan VIP standar."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi resmi Meitu.",
+   "Pilih opsi Log In / Masuk.",
+   "Masukkan email dan kata sandi yang diberikan.",
+   "Pilih profil yang tersedia.",
+   "Akun siap digunakan."
+  ],
+  "ketentuan": [
+   "Direkomendasikan untuk perangkat Android.",
+   "Penggunaan perangkat iOS belum sepenuhnya stabil.",
+   "Dilarang mengubah informasi akun.",
+   "Dilarang membagikan akses tanpa izin.",
+   "Hubungi admin jika mengalami kendala."
+  ],
+  "garansi": [
+   "Berlaku untuk kendala backfree.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Tidak berlaku jika melanggar ketentuan penggunaan."
+  ]
+ },
+ {
+  "id": "picsart",
+  "title": "PicsArt",
+  "category": "Desain & Kreatif",
+  "numStr": "25",
+  "detailProduk": [
+   "Tipe Akun: Private",
+   "Durasi: 3 Hari",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Akses berbagai fitur editing premium.",
+   "Gunakan filter dan efek eksklusif.",
+   "Nikmati koleksi stiker dan template premium.",
+   "Hapus background foto dengan mudah.",
+   "Ekspor hasil edit tanpa watermark."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi atau situs resmi PicsArt.",
+   "Pilih opsi Log In / Masuk.",
+   "Masukkan email dan kata sandi akun yang diberikan.",
+   "Selesaikan proses login sesuai instruksi yang muncul.",
+   "PicsArt siap digunakan."
+  ],
+  "ketentuan": [
+   "Maksimal masuk pada 2 perangkat.",
+   "Dilarang mengubah informasi akun.",
+   "Dilarang membagikan akses tanpa izin.",
+   "Hubungi admin jika mengalami kendala."
+  ],
+  "garansi": [
+   "Berlaku untuk kendala backfree.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Tidak berlaku jika melanggar ketentuan penggunaan."
+  ]
+ },
+ {
+  "id": "wink",
+  "title": "WINK",
+  "category": "Desain & Kreatif",
+  "numStr": "38",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual)",
+   "Durasi: 1 Minggu",
+   "Perangkat: Android / iOS"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Akses berbagai fitur editing foto premium.",
+   "Gunakan filter dan efek eksklusif.",
+   "Nikmati fitur retouch wajah dan tubuh.",
+   "Gunakan berbagai tools kecantikan dan makeup.",
+   "Hasilkan foto lebih menarik dengan fitur premium."
+  ],
+  "caraAktivasi": [
+   "Download dan buka aplikasi Wink.",
+   "Login menggunakan akun yang diberikan.",
+   "Ikuti instruksi aktivasi sesuai produk.",
+   "Pastikan fitur VIP sudah aktif.",
+   "Pembelian berarti menyetujui panduan dan ketentuan penggunaan."
+  ],
+  "ketentuan": [
+   "Direkomendasikan untuk penggunaan pada perangkat Android.",
+   "Penggunaan pada perangkat iOS belum sepenuhnya stabil.",
+   "Pastikan perangkat mendukung aplikasi Wink.",
+   "Dilarang membagikan akses tanpa izin.",
+   "Pembelian berarti menyetujui panduan dan ketentuan penggunaan."
+  ],
+  "garansi": [
+   "Berlaku untuk kendala backfree.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Tidak berlaku jika melanggar ketentuan penggunaan."
+  ]
+ },
+ {
+  "id": "bstation",
+  "title": "Bstation",
+  "category": "Video & Streaming",
+  "numStr": "04",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual)",
+   "Durasi: 1 Minggu",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Akses ribuan judul anime populer dan eksklusif.",
+   "Kualitas streaming tinggi hingga 1080P Full HD.",
+   "Menonton tayangan terbaru tanpa gangguan iklan.",
+   "Fitur download episode untuk ditonton tanpa internet.",
+   "Dukungan multi-bahasa termasuk subtitle Indonesia."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi resmi Bstation.",
+   "Pilih opsi Log In / Masuk.",
+   "Masukkan email dan kata sandi yang telah diberikan.",
+   "Pastikan status keanggotaan premium telah aktif.",
+   "Aplikasi siap digunakan untuk menikmati tayangan anime."
+  ],
+  "ketentuan": [
+   "Gunakan akun hanya pada 1 perangkat aktif.",
+   "Dilarang keras menyebarkan atau menjual kembali akun.",
+   "Dilarang mengubah informasi profil atau password.",
+   "Gunakan koneksi internet yang stabil untuk streaming lancar."
+  ],
+  "garansi": [
+   "Garansi penggantian akun jika VIP hilang sebelum 1 minggu.",
+   "Sertakan bukti screenshot profil dan tanggal transaksi.",
+   "Admin akan memproses pengecekan dalam waktu cepat.",
+   "Garansi tidak berlaku jika akun terkena ban akibat aktivitas ilegal."
+  ]
+ },
+ {
+  "id": "disney",
+  "title": "Disney",
+  "category": "Video & Streaming",
+  "numStr": "41",
+  "detailProduk": [
+   "Tipe Akun: Private",
+   "Durasi: 1 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Akses berbagai film dan serial Disney+.",
+   "Nikmati konten eksklusif Disney+ Originals.",
+   "Menonton tanpa gangguan iklan.",
+   "Tersedia berbagai pilihan genre dan kategori.",
+   "Nikmati tayangan melalui perangkat yang didukung."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi atau situs resmi Disney+.",
+   "Pilih opsi Log In / Masuk.",
+   "Masukkan email dan kata sandi yang diberikan.",
+   "Pilih profil sesuai ketentuan paket.",
+   "Disney+ siap digunakan."
+  ],
+  "ketentuan": [
+   "Maksimal masuk pada 3 perangkat.",
+   "Dilarang mengubah informasi akun.",
+   "Dilarang membagikan akses tanpa izin.",
+   "Hubungi admin jika mengalami kendala."
+  ],
+  "garansi": [
+   "Garansi backfree berlaku selama 25 hari sejak aktivasi.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Garansi tidak berlaku jika melanggar ketentuan penggunaan."
+  ]
+ },
+ {
+  "id": "hbo-max",
+  "title": "HBO Max",
+  "category": "Video & Streaming",
+  "numStr": "18",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual)",
+   "Durasi: 1 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Akses berbagai film dan serial premium.",
+   "Nikmati tayangan HBO Originals.",
+   "Akses film dari Warner Bros. dan DC.",
+   "Tersedia berbagai pilihan film dan serial populer.",
+   "Nikmati tayangan melalui perangkat yang didukung."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi atau situs resmi HBO Max.",
+   "Pilih opsi Log In / Masuk.",
+   "Masukkan email dan kata sandi yang diberikan.",
+   "Pilih profil yang tersedia.",
+   "Akun siap digunakan."
+  ],
+  "ketentuan": [
+   "Maksimal masuk pada 2 perangkat.",
+   "Dilarang mengubah informasi akun.",
+   "Dilarang membagikan akses tanpa izin.",
+   "Hubungi admin jika mengalami kendala."
+  ],
+  "garansi": [
+   "Berlaku untuk kendala backfree.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Tidak berlaku jika melanggar ketentuan penggunaan."
+  ]
+ },
+ {
+  "id": "iqiyi",
+  "title": "IQIYI",
+  "category": "Video & Streaming",
+  "numStr": "19",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual)",
+   "Durasi: 1 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Akses film dan drama eksklusif VIP.",
+   "Nikmati berbagai drama Korea, China, dan Thailand.",
+   "Menonton tanpa iklan pra-putar.",
+   "Kualitas streaming hingga 1080P.",
+   "Download tayangan untuk ditonton offline."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi atau situs resmi IQIYI.",
+   "Pilih opsi Log In / Masuk.",
+   "Masukkan email dan kata sandi yang diberikan.",
+   "Pilih profil yang tersedia.",
+   "Akun siap digunakan."
+  ],
+  "ketentuan": [
+   "Maksimal masuk pada 2 perangkat.",
+   "Dilarang mengubah informasi akun.",
+   "Dilarang membagikan akses tanpa izin.",
+   "Hubungi admin jika mengalami kendala."
+  ],
+  "garansi": [
+   "Berlaku untuk kendala backfree.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Tidak berlaku jika melanggar ketentuan penggunaan."
+  ]
+ },
+ {
+  "id": "loklok",
+  "title": "LOKLOK",
+  "category": "Video & Streaming",
+  "numStr": "20",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual)",
+   "Durasi: 1 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Akses berbagai film dan serial premium.",
+   "Nikmati drama Korea, China, dan Thailand.",
+   "Menonton tanpa iklan.",
+   "Kualitas streaming lebih tinggi.",
+   "Akses koleksi tayangan eksklusif VIP."
+  ],
+  "caraAktivasi": [
+   "Buka situs loklok yang disediakan oleh admin",
+   "Pilih opsi Log In / Masuk.",
+   "Masukkan email dan kata sandi yang diberikan.",
+   "Pilih profil yang tersedia.",
+   "Akun siap digunakan."
+  ],
+  "ketentuan": [
+   "Maksimal masuk pada 3 perangkat.",
+   "Dilarang mengubah informasi akun.",
+   "Dilarang membagikan akses tanpa izin.",
+   "Hubungi admin jika mengalami kendala."
+  ],
+  "garansi": [
+   "Berlaku untuk kendala backfree.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Tidak berlaku jika melanggar ketentuan penggunaan."
+  ]
+ },
+ {
+  "id": "netflix",
+  "title": "Netflix",
+  "category": "Video & Streaming",
+  "numStr": "23",
+  "detailProduk": [
+   "Tipe Akun: Sharing (1P 1U / 1P 2U)",
+   "Durasi: 1 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Akses berbagai film dan serial Netflix.",
+   "Nikmati tayangan Netflix Original eksklusif.",
+   "Menonton tanpa gangguan iklan.",
+   "Tersedia berbagai pilihan genre dan kategori.",
+   "Nikmati tayangan melalui perangkat yang didukung."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi atau situs resmi Netflix.",
+   "Pilih opsi Log In / Masuk.",
+   "Masukkan email dan kata sandi yang diberikan.",
+   "Pilih profil sesuai ketentuan paket.",
+   "Netflix siap digunakan."
+  ],
+  "ketentuan": [
+   "Maksimal masuk pada 1 perangkat.",
+   "Dilarang mengubah informasi akun.",
+   "Dilarang membagikan akses tanpa izin.",
+   "Hubungi admin jika mengalami kendala."
+  ],
+  "garansi": [
+   "Berlaku untuk kendala backfree.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Tidak berlaku jika melanggar ketentuan penggunaan."
+  ]
+ },
+ {
+  "id": "prime-video",
+  "title": "Prime Video",
+  "category": "Video & Streaming",
+  "numStr": "26",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual)",
+   "Durasi: 1 Bulan / 6 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Akses berbagai film dan serial premium.",
+   "Nikmati tayangan eksklusif Amazon Originals.",
+   "Tersedia berbagai pilihan genre dan kategori.",
+   "Nikmati kualitas streaming hingga 4K UHD",
+   "Tonton tayangan melalui berbagai perangkat."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi atau situs resmi Prime Video.",
+   "Pilih opsi Log In / Masuk.",
+   "Masukkan email dan kata sandi akun yang diberikan.",
+   "Selesaikan proses login sesuai instruksi yang muncul.",
+   "Prime Video siap digunakan."
+  ],
+  "ketentuan": [
+   "Maksimal masuk pada 2 perangkat.",
+   "Dilarang mengubah informasi akun.",
+   "Dilarang membagikan akses tanpa izin.",
+   "Hubungi admin jika mengalami kendala."
+  ],
+  "garansi": [
+   "Berlaku untuk kendala backfree.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Tidak berlaku jika melanggar ketentuan penggunaan."
+  ]
+ },
+ {
+  "id": "viu",
+  "title": "VIU",
+  "category": "Video & Streaming",
+  "numStr": "35",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual)",
+   "Durasi: Lifetime",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Akses berbagai film dan serial premium.",
+   "Nikmati drama Korea, China, Thailand, dan lainnya.",
+   "Menonton tanpa gangguan iklan.",
+   "Nikmati kualitas streaming hingga Full HD.",
+   "Download tayangan untuk ditonton secara offline."
+  ],
+  "caraAktivasi": [
+   "Download dan buka aplikasi Viu.",
+   "Login menggunakan akun yang diberikan.",
+   "Masukkan kode atau ikuti instruksi aktivasi jika diminta.",
+   "Pastikan status Viu Premium sudah aktif.",
+   "Pembelian berarti menyetujui panduan dan ketentuan penggunaan."
+  ],
+  "ketentuan": [
+   "Maksimal masuk pada 2 perangkat.",
+   "Dilarang mengubah informasi akun.",
+   "Dilarang membagikan akses tanpa izin.",
+   "Hubungi admin jika mengalami kendala."
+  ],
+  "garansi": [
+   "Berlaku untuk kendala backfree 3 Bulan.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Tidak berlaku jika melanggar ketentuan penggunaan."
+  ]
+ },
+ {
+  "id": "wetv",
+  "title": "WeTV",
+  "category": "Video & Streaming",
+  "numStr": "37",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual)",
+   "Durasi: 1 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Akses berbagai film dan serial premium.",
+   "Nikmati drama China, Korea, Thailand, dan lainnya.",
+   "Menonton tanpa gangguan iklan.",
+   "Nikmati kualitas streaming hingga Full HD.",
+   "Download tayangan untuk ditonton secara offline."
+  ],
+  "caraAktivasi": [
+   "Download dan buka aplikasi WeTV.",
+   "Login menggunakan akun yang diberikan.",
+   "Masukkan kode atau ikuti instruksi aktivasi jika diminta.",
+   "Pastikan status WeTV Premium sudah aktif.",
+   "Pembelian berarti menyetujui panduan dan ketentuan penggunaan."
+  ],
+  "ketentuan": [
+   "Maksimal masuk pada 2 perangkat.",
+   "Dilarang mengubah informasi akun.",
+   "Dilarang membagikan akses tanpa izin.",
+   "Hubungi admin jika mengalami kendala."
+  ],
+  "garansi": [
+   "Berlaku untuk kendala backfree.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Tidak berlaku jika melanggar ketentuan penggunaan."
+  ]
+ },
+ {
+  "id": "youtube",
+  "title": "YouTube",
+  "category": "Video & Streaming",
+  "numStr": "39",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual)",
+   "Durasi: 1 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Menonton video tanpa gangguan iklan.",
+   "Memutar video di latar belakang.",
+   "Download video untuk ditonton secara offline.",
+   "Akses YouTube Music Premium.",
+   "Nikmati pengalaman menonton yang lebih nyaman."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi atau situs YouTube.",
+   "Login menggunakan akun Google yang diberikan admin.",
+   "Ikuti instruksi aktivasi yang diberikan.",
+   "Pastikan status YouTube Premium sudah aktif.",
+   "Pembelian berarti menyetujui panduan dan ketentuan penggunaan."
+  ],
+  "ketentuan": [
+   "Gunakan akun Google yang diberikan oleh admin.",
+   "Dilarang mengubah email atau kata sandi akun.",
+   "Dilarang mengubah pengaturan langganan.",
+   "Jaga kerahasiaan informasi login akun.",
+   "Pembelian berarti menyetujui panduan dan ketentuan penggunaan."
+  ],
+  "garansi": [
+   "Berlaku untuk kendala backfree.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Tidak berlaku jika melanggar ketentuan penggunaan."
+  ]
+ },
+ {
+  "id": "camscanner",
+  "title": "CamScanner",
+  "category": "Produktivitas",
+  "numStr": "05",
+  "detailProduk": [
+   "Tipe Akun: Private (Pelajar)",
+   "Durasi: 1 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Pindai dokumen kualitas tinggi tanpa watermark CamScanner.",
+   "Fitur OCR (Optical Character Recognition) akurasi tinggi.",
+   "Ekspor hasil scan ke format PDF, Word, atau Excel.",
+   "Penyimpanan cloud dokumen lebih luas dan aman."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi resmi CamScanner.",
+   "Pilih opsi Log In / Masuk.",
+   "Masukkan email dan kata sandi yang telah diberikan.",
+   "Pastikan status Edu/Premium telah aktif pada akun.",
+   "Mulai pindai dokumen penting dengan fitur premium."
+  ],
+  "ketentuan": [
+   "Batas penggunaan perangkat sesuai ketentuan paket pelajar.",
+   "Dilarang menyalahgunakan akun untuk aktivitas yang melanggar hukum.",
+   "Dilarang mengganti email verifikasi sekolah/institusi.",
+   "Simpan cadangan dokumen secara mandiri secara berkala."
+  ],
+  "garansi": [
+   "Garansi berlaku penuh selama periode 1 bulan aktif.",
+   "Klaim garansi wajib menunjukkan tangkapan layar status akun.",
+   "Penggantian akun diberikan apabila akun bermasalah dari sistem.",
+   "Garansi hangus jika pengguna sengaja mengubah pengaturan keamanan."
+  ]
+ },
+ {
+  "id": "duolingo",
+  "title": "Duolingo",
+  "category": "Produktivitas",
+  "numStr": "11",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual)",
+   "Durasi: 1 Bulan / 1 Tahun",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Fitur Nyawa Tanpa Batas (Unlimited Hearts) bebas salah.",
+   "Belajar bahasa asing tanpa jeda iklan yang mengganggu.",
+   "Akses fitur Latihan Khusus (Practice Hub) untuk mengasah kelemahan.",
+   "Uji coba level kursus tanpa batas poin energi."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi atau situs resmi Duolingo.",
+   "Pilih opsi Log In / Masuk.",
+   "Masukkan email dan kata sandi yang telah diberikan.",
+   "Pastikan ikon Super Duolingo menyala di beranda aplikasi.",
+   "Mulai petualangan belajar bahasa asing favorit Anda."
+  ],
+  "ketentuan": [
+   "Gunakan pada perangkat pribadi Anda.",
+   "Dilarang keluar masuk akun terlalu sering dalam waktu singkat.",
+   "Dilarang merubah kata sandi jika menggunakan sistem sharing keluarga.",
+   "Pertahankan streak belajar Anda setiap hari."
+  ],
+  "garansi": [
+   "Garansi status Super Duolingo aktif sesuai masa langganan.",
+   "Klaim cukup melampirkan screenshot profil akun Duolingo.",
+   "Proses reinvite atau aktivasi ulang ditangani dengan cepat.",
+   "Garansi hangus jika pengguna sengaja meninggalkan grup keluarga."
+  ]
+ },
+ {
+  "id": "google-drive",
+  "title": "Google Drive",
+  "category": "Produktivitas",
+  "numStr": "17",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual)",
+   "Durasi: 3 Bulan / 18 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Kapasitas penyimpanan Google Drive 5 TB.",
+   "Penyimpanan terintegrasi dengan Gmail.",
+   "Penyimpanan terintegrasi dengan Google Photos.",
+   "Simpan dan akses file secara online.",
+   "Akses file melalui berbagai perangkat."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi atau situs resmi Google Drive.",
+   "Pilih opsi Log In / Masuk.",
+   "Masukkan email akun yang diterima setelah pembelian.",
+   "Selesaikan proses masuk menggunakan metode autentikasi akun.",
+   "Akun siap digunakan."
+  ],
+  "ketentuan": [
+   "Maksimal masuk pada 2 perangkat.",
+   "Boleh mengubah informasi akun.",
+   "Dilarang membagikan akses tanpa izin.",
+   "Hubungi admin jika mengalami kendala."
+  ],
+  "garansi": [
+   "Berlaku untuk kendala backfree 1 Bulan.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Tidak berlaku jika melanggar ketentuan penggunaan."
+  ]
+ },
+ {
+  "id": "ms-office-365",
+  "title": "MS Office 365",
+  "category": "Produktivitas",
+  "numStr": "22",
+  "detailProduk": [
+   "Tipe Akun: Private (Keluarga)",
+   "Durasi: 1 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Akses ke Word, Excel, dan PowerPoint.",
+   "Tool Produktivitas & pengeditan premium.",
+   "Penyimpanan cloud dengan one drive.",
+   "Buat, Edit, dan bagikan dokumen dengan mudah.",
+   "Akses lintas perangkat & sinkronisasi."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi atau situs resmi MS Office 365.",
+   "Pilih opsi Log In / Masuk.",
+   "Masukkan email dan kata sandi yang diberikan.",
+   "Pilih profil yang tersedia.",
+   "Akun siap digunakan."
+  ],
+  "ketentuan": [
+   "Maksimal masuk pada 2 perangkat.",
+   "Dilarang mengubah informasi akun.",
+   "Dilarang membagikan akses tanpa izin.",
+   "Hubungi admin jika mengalami kendala."
+  ],
+  "garansi": [
+   "Berlaku untuk kendala backfree.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Tidak berlaku jika melanggar ketentuan penggunaan."
+  ]
+ },
+ {
+  "id": "scribd",
+  "title": "Scribd",
+  "category": "Produktivitas",
+  "numStr": "27",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual)",
+   "Durasi: 1 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Akses berbagai koleksi buku digital dan e-book.",
+   "Baca berbagai audiobook dan podcast.",
+   "Temukan jurnal, dokumen, dan materi edukasi.",
+   "Akses berbagai referensi untuk belajar dan bekerja.",
+   "Nikmati konten premium melalui satu platform."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi atau situs resmi Scribd.",
+   "Pilih opsi Log In / Masuk.",
+   "Masukkan email dan kata sandi akun yang diberikan.",
+   "Selesaikan proses login sesuai instruksi yang muncul.",
+   "Scribd siap digunakan."
+  ],
+  "ketentuan": [
+   "Maksimal masuk pada 2 perangkat.",
+   "Dilarang mengubah informasi akun.",
+   "Dilarang membagikan akses tanpa izin.",
+   "Hubungi admin jika mengalami kendala."
+  ],
+  "garansi": [
+   "Berlaku untuk kendala backfree.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Tidak berlaku jika melanggar ketentuan penggunaan."
+  ]
+ },
+ {
+  "id": "zoom",
+  "title": "ZOOM",
+  "category": "Produktivitas",
+  "numStr": "40",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual)",
+   "Durasi: 2 Minggu / 1 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Durasi meeting hingga 30 jam.",
+   "Mendukung hingga 100 peserta.",
+   "Akses fitur perekaman Cloud Recording.",
+   "Akses fitur AI Companion.",
+   "Nikmati fitur meeting premium Zoom."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi atau situs resmi Zoom.",
+   "Login menggunakan akun yang diberikan admin.",
+   "Ikuti instruksi aktivasi dari admin.",
+   "Pastikan status Zoom Pro sudah aktif.",
+   "Pembelian berarti menyetujui panduan dan ketentuan penggunaan."
+  ],
+  "ketentuan": [
+   "Gunakan akun sesuai ketentuan paket.",
+   "Dilarang mengubah informasi akun tanpa izin.",
+   "Paket 1 bulan diperpanjang otomatis setiap 2 minggu.",
+   "Pastikan akun tetap aktif selama masa penggunaan.",
+   "Pembelian berarti menyetujui panduan dan ketentuan penggunaan."
+  ],
+  "garansi": [
+   "Berlaku untuk kendala backfree.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Tidak berlaku jika melanggar ketentuan penggunaan."
+  ]
+ },
+ {
+  "id": "chatgpt",
+  "title": "ChatGPT",
+  "category": "Kecerdasan Buatan",
+  "numStr": "09",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual Plus)",
+   "Durasi: 1 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Akses penuh ke model GPT-4o dengan respon cepat.",
+   "Fitur pembuatan dan analisis gambar DALL-E.",
+   "Akses fitur Advanced Voice Mode dan browsing internet.",
+   "Kemampuan analisis data dokumen dan file coding.",
+   "Akses ke ribuan Custom GPTs untuk kebutuhan spesifik."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi atau situs resmi ChatGPT.",
+   "Pilih opsi Log In / Masuk.",
+   "Masukkan email dan kata sandi yang telah diberikan.",
+   "Pastikan ikon ChatGPT Plus telah muncul di pojok kiri atas.",
+   "Mulai sesi percakapan cerdas dengan AI."
+  ],
+  "ketentuan": [
+   "Akun khusus penggunaan individu (maksimal 1 perangkat aktif).",
+   "Dilarang mengubah sandi, email, atau metode langganan.",
+   "Dilarang membagikan sesi obrolan kepada publik tanpa izin.",
+   "Patuhi batas batasan pesan OpenAI yang berlaku otomatis."
+  ],
+  "garansi": [
+   "Garansi 3 hari (dihitung sejak awal pembelian)",
+   "Sertakan screenshot halaman profil dan pesan kendala.",
+   "Garansi batal jika akun terkena suspend akibat prompt melanggar kebijakan OpenAI."
+  ]
+ },
+ {
+  "id": "gemini-account",
+  "title": "Gemini Account",
+  "category": "Kecerdasan Buatan",
+  "numStr": "13",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual)",
+   "Durasi: 6 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Akses Gemini AI PLUS - PRO.",
+   "Akses model AI Gemini dengan kemampuan PRO.",
+   "Akses fitur Deep Research.",
+   "Akses pembuatan gambar berbasis AI.",
+   "Penyimpanan Google Drive hingga 5000 GB."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi atau situs resmi Gemini AI.",
+   "Pilih opsi Log In / Masuk.",
+   "Masukkan email akun yang diterima setelah pembelian.",
+   "Selesaikan proses masuk menggunakan metode autentikasi akun.",
+   "Akun siap digunakan."
+  ],
+  "ketentuan": [
+   "Maksimal masuk pada 1 perangkat.",
+   "Boleh mengubah informasi akun.",
+   "Dilarang membagikan akses tanpa izin.",
+   "Hubungi admin jika mengalami kendala."
+  ],
+  "garansi": [
+   "Berlaku untuk pertama kali login.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Tidak berlaku jika melanggar ketentuan penggunaan."
+  ]
+ },
+ {
+  "id": "gemini-link",
+  "title": "Gemini Link",
+  "category": "Kecerdasan Buatan",
+  "numStr": "14",
+  "detailProduk": [
+   "Tipe Akun: Link Redeem",
+   "Durasi: 1 Tahun",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Akses Gemini AI PLUS selama 1 Tahun.",
+   "Akses model AI Gemini dengan kemampuan PRO.",
+   "Akses fitur Deep Research.",
+   "Akses pembuatan gambar berbasis AI.",
+   "Penyimpanan Google Drive hingga 400 GB."
+  ],
+  "caraAktivasi": [
+   "Gunakan Gmail yang belum pernah berlangganan Gemini AI PRO.",
+   "Buka link redeem yang diberikan setelah pembelian.",
+   "Login menggunakan akun Google yang ingin digunakan.",
+   "Ikuti instruksi redeem hingga proses aktivasi selesai.",
+   "Wajib melakukan recording selama proses klaim sebagai bukti aktivasi."
+  ],
+  "ketentuan": [
+   "Wajib Gmail yang belum pernah berlangganan Gemini AI PRO.",
+   "Link redeem hanya dapat digunakan satu kali.",
+   "Dilarang membagikan link redeem kepada pihak lain.",
+   "Pastikan proses redeem dilakukan pada akun yang benar.",
+   "Hubungi admin apabila mengalami kendala."
+  ],
+  "garansi": [
+   "Garansi berlaku apabila link redeem tidak dapat digunakan.",
+   "Masa klaim maksimal 1 hari setelah pembelian.",
+   "Wajib melampirkan bukti berupa hasil recording.",
+   "Klaim diproses setelah verifikasi admin."
+  ]
+ },
+ {
+  "id": "perplexity-ai",
+  "title": "Perplexity AI",
+  "category": "Kecerdasan Buatan",
+  "numStr": "24",
+  "detailProduk": [
+   "Tipe Akun: Sharing",
+   "Durasi: 1 Minggu / 1 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Akses fitur pencarian AI premium.",
+   "Dapatkan jawaban dengan sumber referensi.",
+   "Gunakan berbagai model AI unggulan.",
+   "Lakukan riset dan analisis lebih mendalam.",
+   "Nikmati fitur pencarian tanpa batasan standar."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi atau situs resmi Perplexity.",
+   "Pilih opsi Log In / Masuk.",
+   "Masukkan email dan kata sandi akun yang diberikan.",
+   "Selesaikan proses login sesuai instruksi yang muncul.",
+   "Perplexity AI siap digunakan."
+  ],
+  "ketentuan": [
+   "Maksimal masuk pada 1 perangkat.",
+   "Dilarang mengubah informasi akun.",
+   "Dilarang membagikan akses tanpa izin.",
+   "Hubungi admin jika mengalami kendala."
+  ],
+  "garansi": [
+   "Berlaku untuk kendala backfree.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Tidak berlaku jika melanggar ketentuan penggunaan."
+  ]
+ },
+ {
+  "id": "dana",
+  "title": "DANA",
+  "category": "Dompet Digital",
+  "numStr": "10",
+  "detailProduk": [
+   "Tipe Akun: Basic (Non-Premium)",
+   "Kondisi Akun: Baru",
+   "Status KYC: Belum Premium",
+   "Perangkat: Android / iOS"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Akun baru dan fresh belum pernah digunakan sebelumnya.",
+   "Nomor telepon terdaftar aktif dan aman digunakan.",
+   "Siap digunakan untuk transaksi dasar dompet digital.",
+   "Bebas disambungkan ke berbagai platform pembayaran online."
+  ],
+  "caraAktivasi": [
+   "Buka aplikasi resmi DANA.",
+   "Masukkan nomor handphone yang telah diberikan.",
+   "Masukkan PIN transaksi yang diberikan secara teliti.",
+   "Selesaikan verifikasi OTP dengan bantuan admin jika diminta.",
+   "Akun dompet digital siap untuk digunakan."
+  ],
+  "ketentuan": [
+   "Segera daftarkan email pemulihan untuk keamanan akun Anda.",
+   "Dilarang menggunakan akun untuk aktivitas transaksi ilegal.",
+   "Segala transaksi yang dilakukan adalah tanggung jawab pembeli."
+  ],
+  "garansi": [
+   "Garansi login pertama kali maksimal 1x24 jam setelah order.",
+   "Sertakan screenshot kendala saat mencoba login pertama.",
+   "Penggantian nomor baru jika nomor terblokir saat diserahkan.",
+   "Garansi tidak mencakup saldo atau kendala setelah akun sukses dipakai."
+  ]
+ },
+ {
+  "id": "vpn-express",
+  "title": "VPN Express",
+  "category": "VPN & Keamanan",
+  "numStr": "30",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual)",
+   "Durasi: 3 Hari / 1 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Lindungi koneksi internet dengan enkripsi.",
+   "Jaga privasi saat menjelajah internet.",
+   "Akses server VPN di berbagai negara.",
+   "Nikmati koneksi internet yang lebih aman saat menggunakan Wi-Fi publik.",
+   "Buka akses konten sesuai lokasi server VPN."
+  ],
+  "caraAktivasi": [
+   "Download dan buka aplikasi ExpressVPN.",
+   "Login menggunakan akun yang diberikan.",
+   "Masukkan kode aktivasi jika diminta.",
+   "Izinkan koneksi VPN pada perangkat.",
+   "ExpressVPN siap digunakan."
+  ],
+  "ketentuan": [
+   "Maksimal masuk pada 5 perangkat.",
+   "Dilarang mengubah informasi akun.",
+   "Dilarang membagikan akses tanpa izin.",
+   "Hubungi admin jika mengalami kendala."
+  ],
+  "garansi": [
+   "Berlaku untuk kendala backfree.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Tidak berlaku jika melanggar ketentuan penggunaan."
+  ]
+ },
+ {
+  "id": "vpn-hma",
+  "title": "VPN HMA",
+  "category": "VPN & Keamanan",
+  "numStr": "31",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual)",
+   "Durasi: 1 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Lindungi koneksi internet dengan enkripsi.",
+   "Jaga privasi saat menjelajah internet.",
+   "Akses server VPN di berbagai negara.",
+   "Sembunyikan alamat IP asli.",
+   "Gunakan koneksi lebih aman saat memakai Wi-Fi publik."
+  ],
+  "caraAktivasi": [
+   "Download dan buka aplikasi VPN HMA.",
+   "Login menggunakan akun yang diberikan.",
+   "Masukkan kode aktivasi jika diminta.",
+   "Izinkan koneksi VPN pada perangkat.",
+   "VPN HMA siap digunakan."
+  ],
+  "ketentuan": [
+   "Maksimal masuk pada 5 perangkat.",
+   "Dilarang mengubah informasi akun.",
+   "Dilarang membagikan akses tanpa izin.",
+   "Hubungi admin jika mengalami kendala."
+  ],
+  "garansi": [
+   "Berlaku untuk kendala backfree.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Tidak berlaku jika melanggar ketentuan penggunaan."
+  ]
+ },
+ {
+  "id": "vpn-nord",
+  "title": "VPN NORD",
+  "category": "VPN & Keamanan",
+  "numStr": "32",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual)",
+   "Durasi: 1 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Lindungi koneksi internet dengan enkripsi.",
+   "Jaga privasi saat menjelajah internet.",
+   "Akses server VPN di berbagai negara.",
+   "Sembunyikan alamat IP asli.",
+   "Lindungi koneksi saat menggunakan Wi-Fi publik."
+  ],
+  "caraAktivasi": [
+   "Download dan buka aplikasi VPN NORD.",
+   "Login menggunakan akun yang diberikan.",
+   "Masukkan kode aktivasi jika diminta.",
+   "Izinkan koneksi VPN pada perangkat.",
+   "VPN NORD siap digunakan."
+  ],
+  "ketentuan": [
+   "Maksimal masuk pada 5 perangkat.",
+   "Dilarang mengubah informasi akun.",
+   "Dilarang membagikan akses tanpa izin.",
+   "Hubungi admin jika mengalami kendala."
+  ],
+  "garansi": [
+   "Berlaku untuk kendala backfree.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Tidak berlaku jika melanggar ketentuan penggunaan."
+  ]
+ },
+ {
+  "id": "vpn-proton",
+  "title": "VPN Proton",
+  "category": "VPN & Keamanan",
+  "numStr": "33",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual)",
+   "Durasi: 1 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Lindungi koneksi internet dengan enkripsi.",
+   "Jaga privasi saat menjelajah internet.",
+   "Akses server VPN di berbagai negara.",
+   "Sembunyikan alamat IP asli.",
+   "Nikmati fitur keamanan dan privasi tambahan."
+  ],
+  "caraAktivasi": [
+   "Download dan buka aplikasi VPN Proton.",
+   "Login menggunakan akun yang diberikan.",
+   "Masukkan kode aktivasi jika diminta.",
+   "Izinkan koneksi VPN pada perangkat.",
+   "VPN Proton siap digunakan."
+  ],
+  "ketentuan": [
+   "Maksimal masuk pada 5 perangkat.",
+   "Dilarang mengubah informasi akun.",
+   "Dilarang membagikan akses tanpa izin.",
+   "Hubungi admin jika mengalami kendala."
+  ],
+  "garansi": [
+   "Berlaku untuk kendala backfree.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Tidak berlaku jika melanggar ketentuan penggunaan."
+  ]
+ },
+ {
+  "id": "vpn-surfshark",
+  "title": "VPN Surfshark",
+  "category": "VPN & Keamanan",
+  "numStr": "34",
+  "detailProduk": [
+   "Tipe Akun: Private (Individual)",
+   "Durasi: 1 Bulan",
+   "Perangkat: Semua"
+  ],
+  "daftarAkun": [],
+  "benefitItems": [
+   "Lindungi koneksi internet dengan enkripsi.",
+   "Jaga privasi saat menjelajah internet.",
+   "Akses server VPN di berbagai negara.",
+   "Sembunyikan alamat IP asli.",
+   "Lindungi koneksi pada berbagai perangkat."
+  ],
+  "caraAktivasi": [
+   "Download dan buka aplikasi VPN Surfshark.",
+   "Login menggunakan akun yang diberikan.",
+   "Masukkan kode aktivasi jika diminta.",
+   "Izinkan koneksi VPN pada perangkat.",
+   "VPN Surfshark siap digunakan."
+  ],
+  "ketentuan": [
+   "Maksimal masuk pada 1 perangkat.",
+   "Dilarang mengubah informasi akun.",
+   "Dilarang membagikan akses tanpa izin.",
+   "Hubungi admin jika mengalami kendala."
+  ],
+  "garansi": [
+   "Berlaku untuk kendala backfree.",
+   "Wajib melampirkan bukti berupa tangkapan layar atau video.",
+   "Klaim diproses setelah verifikasi admin.",
+   "Tidak berlaku jika melanggar ketentuan penggunaan."
+  ]
+ }
+]

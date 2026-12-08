@@ -1,0 +1,27 @@
+{
+  "name": "spnb-wa-gateway",
+  "version": "0.1.0",
+  "description": "Gateway WhatsApp khusus SPNB DIGITAL (docs/05-gateway-whatsapp.md)",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.1.0",
+    "dotenv": "^18.0.10",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/qrcode": "^1.5.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "private": true,
+  "type": "module"
+}

@@ -1,0 +1,27 @@
+# dependensi, build, dan data runtime
+node_modules/
+.next/
+store/node_modules/
+store/.next/
+store/tsconfig.tsbuildinfo
+store/media/
+store/next-env.d.ts
+
+# rahasia: kredensial database, kunci DOKU RSA, kunci vault
+.env
+.env.*
+!.env.example
+deploy/.env
+deploy/store.env
+deploy/gateway.env
+certs/
+*.pem
+*.key
+
+# log, arsip, dan berkas kerja lokal
+*.log
+*.zip
+.chrome-*
+.tmp/
+.mock-paid/
+dev-mock/
