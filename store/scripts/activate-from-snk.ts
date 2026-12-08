@@ -4,7 +4,7 @@ import { prisma } from "@/lib/prisma";
 
 // Aktifkan seluruh produk supplier dan isi kontennya dari SNK yang sudah
 // dipublikasikan di snk.spnbdigital.id (salinan datanya ada di
-// ../snk-products.json pada repo VPS ini). Aturan:
+// store/snk-products.json pada repo VPS ini). Aturan:
 //  - produk BLOCKED tidak disentuh (D-35: Email Fresh, DANA Fresh, GSuite
 //    Payment, Getcontact);
 //  - nama supplier tidak boleh muncul (D-21/D-68), teks SNK dibersihkan lebih
@@ -108,7 +108,7 @@ async function ensureCategories() {
 }
 
 async function main() {
-  const snkPath = process.env.SNK_PRODUCTS_PATH ?? "../snk-products.json";
+  const snkPath = process.env.SNK_PRODUCTS_PATH ?? "snk-products.json";
   const raw = JSON.parse(readFileSync(snkPath, "utf8")) as Snk[];
   const snkById = new Map(raw.map((s) => [s.id, s]));
   const categoryIdBySlug = await ensureCategories();

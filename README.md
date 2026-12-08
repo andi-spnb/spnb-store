@@ -17,7 +17,7 @@ wa-gateway/   gateway WhatsApp gaya Fonnte (Baileys)
 deploy/       docker compose, Caddyfile, contoh env, backup.sh
 fixtures/     contoh respons supplier untuk SUPPLIER_MODE=mock
 docs/         arsitektur, ERD, keputusan, integrasi DOKU/Premiumisme
-snk-products.json   data SNK untuk scripts/activate-from-snk.ts
+store/snk-products.json   data SNK untuk scripts/activate-from-snk.ts
 ```
 
 ## Menjalankan lokal
@@ -61,3 +61,5 @@ npm run stock:audit
 cd store
 npx tsx scripts/activate-from-snk.ts --apply
 ```
+
+Data yang dibaca: `store/snk-products.json` (atau `SNK_PRODUCTS_PATH` bila diisi).

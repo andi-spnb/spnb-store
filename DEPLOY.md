@@ -13,8 +13,9 @@ vps/
   deploy/       docker compose, Caddyfile, contoh env, skrip cadangan
   fixtures/     data contoh supplier (mode mock)
   docs/         arsitektur, ERD, keputusan, integrasi
-  snk-products.json   salinan data SNK untuk skrip aktivasi konten
 ```
+
+Data SNK untuk aktivasi konten ada di `store/snk-products.json`.
 
 ## 1. Prasyarat
 
@@ -123,7 +124,7 @@ docker compose exec store npm run sync          # tulis katalog
 Produk tanpa entri SNK tetap `DRAFT`. Publikasikan produk stok akun lewat editor
 katalog, lalu unggah akun di panel "Stok akun".
 
-Konten SNK untuk aktivasi produk berasal dari `snk-products.json` di akar repo
+Konten SNK untuk aktivasi produk berasal dari `store/snk-products.json`
 (salinan `src/data/products.json` dari repo situs). Setelah SNK berubah, salin
 ulang berkas itu, lalu:
 
